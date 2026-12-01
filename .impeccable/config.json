@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-01T01:30:02.728Z",
+        "reason": "Claude judged: .bubble i 三個點只在卡通人物正在說話（.toon.talk）時顯示，跟真實播放狀態連動，且已支援減少動態設定"
+      }
+    ]
+  }
+}
