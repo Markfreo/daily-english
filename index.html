@@ -252,18 +252,12 @@ textarea{width:100%;min-height:120px;border:1.5px solid var(--line);border-radiu
 .toon.talk.g1 .gest{animation:explain 1.1s ease-in-out infinite alternate}
 .toon.talk.g2 .gest{animation:raise .9s ease-in-out infinite alternate}
 .toon.talk.g3 .gest{animation:palm 1.4s ease-in-out infinite alternate}
-.bubble{position:absolute;top:2%;left:72%;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:4px 10px;display:flex;gap:4px;opacity:0;transform:scale(.6);transition:opacity .15s,transform .15s}
-.toon.r .bubble{left:auto;right:72%}
-.toon.talk .bubble{opacity:1;transform:scale(1)}
-.bubble i{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:dot .9s infinite}
-.bubble i:nth-child(2){animation-delay:.15s}.bubble i:nth-child(3){animation-delay:.3s}
 @keyframes yap{from{transform:scaleY(.3)}to{transform:scaleY(1.2)}}
 @keyframes hbob{from{transform:rotate(-1deg)}to{transform:rotate(1deg)}}
 @keyframes nod{0%,55%,100%{transform:rotate(0)}65%{transform:rotate(4deg)}75%{transform:rotate(0)}85%{transform:rotate(3.5deg)}}
 @keyframes explain{from{transform:rotate(-14deg)}to{transform:rotate(-30deg)}}
 @keyframes raise{from{transform:rotate(-30deg)}to{transform:rotate(-44deg)}}
 @keyframes palm{from{transform:rotate(-8deg)}to{transform:rotate(-22deg)}}
-@keyframes dot{0%,60%,100%{opacity:.25}30%{opacity:1}}
 /* 單字圖 */
 .wtop{display:flex;gap:14px;align-items:flex-start}
 .wpic{flex:0 0 112px;width:112px;height:112px;border-radius:12px;overflow:hidden;background:var(--bg);display:grid;place-items:center}
@@ -295,7 +289,7 @@ textarea{width:100%;min-height:120px;border:1.5px solid var(--line);border-radiu
 .sheet .exzh{color:var(--muted);font-size:15px}
 .sheet .say{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;width:38px;height:38px;display:grid;place-items:center;color:var(--accent);cursor:pointer}
 .sheet .pos{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.toon *,.bubble i{animation:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.toon *{animation:none!important}}
 </style>
 
 <div class="wrap" id="app">
@@ -443,7 +437,7 @@ function videoView() {
 let clips = {};
 const clip = (name) => (clips[name] ||= new Audio(name.includes("/") ? name : url(DAY, "audio/" + name + ".mp3")));
 let speed = store.get("speed", 1);
-function stopAll() { if (isVideo()) { if (YTS.p || YTS.wantPlay) dialogue.pause(); } else audioEl.pause(); Object.values(clips).forEach(a => a.pause()); }
+function stopAll() { seqId++; if (isVideo()) { if (YTS.p || YTS.wantPlay) dialogue.pause(); } else audioEl.pause(); Object.values(clips).forEach(a => a.pause()); }
 function playClip(name) { stopAll(); const a = clip(name); a.currentTime = 0; a.play().catch(() => {}); }
 
 // 播一段（某一句），播完自動停
@@ -566,7 +560,7 @@ function stageView({ small = false } = {}) {
   const toons = names.map((n, i) => {
     const el = h("div", { class: "toon m-neutral" + (i ? " r" : "") + (MOUTH ? " lip" : "") + (MOUTH && MOUTH.cues ? " cue" : "") });
     el.insertAdjacentHTML("beforeend", toonSVG(/^[ab]f_/.test(L.speakers[n].voice), i, formal));
-    el.append(h("div", { class: "bubble" }, h("i"), h("i"), h("i")), h("span", { class: "nm" }, n));
+    el.append(h("span", { class: "nm" }, n));
     box.append(el);
     return el;
   });
@@ -609,14 +603,18 @@ let COMMON = {};
 const WORD_RE = /[A-Za-z]+(?:['’][A-Za-z]+)*/g;
 const normW = (w) => w.toLowerCase().replace(/’/g, "'");
 // 備案：音檔載入失敗才用手機內建聲音（避開 Albert 這類怪聲音，優先 Samantha／Ava）
-function speak(text) {
+// onDone：念完（或念失敗）後要接著做的事，例如播放序列的下一段；只會呼叫一次
+function speak(text, onDone) {
+  let called = false;
+  const done = () => { if (called) return; called = true; if (onDone) onDone(); };
   try {
     const u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; u.rate = 0.9;
     const vs = speechSynthesis.getVoices().filter(v => /^en[-_]US/i.test(v.lang));
     const v = ["Samantha", "Ava", "Allison", "Susan", "Google US English"].map(n => vs.find(x => x.name.startsWith(n))).find(Boolean);
     if (v) u.voice = v;
+    u.onend = done; u.onerror = done;
     speechSynthesis.cancel(); speechSynthesis.speak(u);
-  } catch {}
+  } catch { done(); }
 }
 // 單字卡音檔（美式女聲 Heart）：這課的字在 content/<日期>/audio/gloss/，共用基本字在 audio/common/
 const glossFile = (k) => k.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "") || "x";
@@ -629,11 +627,14 @@ function playAudio(src, fallbackText) {
   const a = clip(src); a.onerror = () => speak(fallbackText);
   a.currentTime = 0; a.play().catch(() => speak(fallbackText));
 }
+// 依序播多段音檔；某段音檔載入失敗就改用手機聲音念，念完照樣接下一段（2026-12-01 修：以前會停在失敗那段）
+let seqId = 0;
 function playSeq(srcs, texts) {
-  let i = 0;
-  const next = () => { if (i >= srcs.length) return; const a = clip(srcs[i]); const t = texts[i]; i++;
-    a.onended = next; a.onerror = () => { speak(t); }; a.currentTime = 0; a.play().catch(() => speak(t)); };
-  stopAll(); next();
+  stopAll(); const id = ++seqId; let i = 0;
+  const next = () => { if (id !== seqId || i >= srcs.length) return; const a = clip(srcs[i]); const t = texts[i]; i++;
+    let fell = false; const fallback = () => { if (fell || id !== seqId) return; fell = true; speak(t, next); };
+    a.onended = next; a.onerror = fallback; a.currentTime = 0; a.play().catch(fallback); };
+  next();
 }
 function wordAt(x, y, zone) {
   let node, off;
