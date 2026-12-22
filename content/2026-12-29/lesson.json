@@ -1,0 +1,5101 @@
+{
+ "date": "2026-12-29",
+ "weekday": "週二",
+ "theme": "Doobydobap",
+ "title": "Ramen 101",
+ "titleZh": "拉麵 101：關於拉麵你該知道的一切",
+ "level": "真實影片",
+ "speed": "原速",
+ "scene": "Doobydobap 介紹拉麵的歷史、湯麵配料三大部分，再一步步在家做出米其林風格的清湯拉麵。",
+ "video": {
+  "id": "h8WEY9cesuA",
+  "start": 0,
+  "end": 1111,
+  "channel": "Doobydobap",
+  "title": "RAMEN 101: EVERYTHING You Need to Know about RAMEN"
+ },
+ "speakers": {},
+ "lines": [
+  {
+   "s": "",
+   "en": "This is a bowl of ramen.",
+   "zh": "這是一碗拉麵。"
+  },
+  {
+   "s": "",
+   "en": "But so is this, and this,",
+   "zh": "但這個也是，這個也是，"
+  },
+  {
+   "s": "",
+   "en": "and even this. In Japan alone, there are 24,000",
+   "zh": "甚至這個也是。光是在日本就有兩萬四千"
+  },
+  {
+   "s": "",
+   "en": "ramen shops, with 5,000 just in Tokyo, and every ramen chef has their own take on it, with different toppings",
+   "zh": "家拉麵店，東京就有五千家，而且每個拉麵師傅都有自己的詮釋，配料不同，"
+  },
+  {
+   "s": "",
+   "en": "and soup bases, so it's natural to feel overwhelmed.",
+   "zh": "湯底也不同，所以覺得眼花撩亂很正常。"
+  },
+  {
+   "s": "",
+   "en": "And I am here today to tell you everything you need to know, from ramen history,",
+   "zh": "今天我要來告訴你所有你需要知道的事，從拉麵的歷史、"
+  },
+  {
+   "s": "",
+   "en": "components, and a recipe, so you can recreate the taste of Japan",
+   "zh": "組成，到一份食譜，讓你可以重現日本的味道"
+  },
+  {
+   "s": "",
+   "en": "at home. This is Ramen 101.",
+   "zh": "在家裡。這就是拉麵 101。"
+  },
+  {
+   "s": "",
+   "en": "So, a little about ramen history. Ramen was born in 1859",
+   "zh": "先講一點拉麵的歷史。拉麵誕生於 1859 年"
+  },
+  {
+   "s": "",
+   "en": "in Japan. It was during the Meiji era, where the country was undergoing a lot of changes and was opening",
+   "zh": "的日本。那是明治時代，整個國家正經歷很多變化，正在開放"
+  },
+  {
+   "s": "",
+   "en": "up its ports to trade with neighboring nations. Chinese immigrants sold noodles with soup called lamian",
+   "zh": "港口跟鄰國做貿易。中國移民賣一種帶湯的麵，叫做拉麵"
+  },
+  {
+   "s": "",
+   "en": "in Japan's Chinatown, Yokohama, and ever since then, ramen's popularity started growing, and different regions started taking their own twists,",
+   "zh": "在日本的中華街橫濱，從那時起，拉麵越來越受歡迎，各地也開始做出自己的變化，"
+  },
+  {
+   "s": "",
+   "en": "from Hakata tonkotsu ramen in Fukuoka,",
+   "zh": "從福岡的博多豚骨拉麵、"
+  },
+  {
+   "s": "",
+   "en": "miso ramen in Sapporo, shio in Tokyo, etc. Fast forward to postwar Japan, bread and wheat consumption increased, with wheat being made into ramen",
+   "zh": "札幌的味噌拉麵、東京的鹽味拉麵等等。快轉到戰後的日本，麵包和小麥的消耗量增加，小麥被做成拉麵"
+  },
+  {
+   "s": "",
+   "en": "noodles. By 1950, ramen noodles were increasingly",
+   "zh": "的麵條。到了 1950 年，拉麵越來越常"
+  },
+  {
+   "s": "",
+   "en": "being eaten at outdoor street stalls known as yatai",
+   "zh": "在戶外的路邊攤吃到，這種攤子叫做屋台，"
+  },
+  {
+   "s": "",
+   "en": "that started to spring up across towns and cities, offering workers a quick hot meal at all hours of the day",
+   "zh": "它們開始在各個城鎮冒出來，讓工人一天任何時段都能吃到快速又熱騰騰的一餐，"
+  },
+  {
+   "s": "",
+   "en": "and night. In 1958, a key milestone for ramen was the invention",
+   "zh": "包括晚上。1958 年，拉麵的一個重要里程碑是"
+  },
+  {
+   "s": "",
+   "en": "of instant noodles by Momofuku Ando, the Taiwanese-Japanese founder of Nissin Foods. This allowed anyone to make comfort",
+   "zh": "泡麵的發明，發明者是安藤百福，日清食品的台裔日籍創辦人。這讓任何人都能做出療癒的"
+  },
+  {
+   "s": "",
+   "en": "soul food at home in just a few easy",
+   "zh": "靈魂食物，在家只要簡單幾個"
+  },
+  {
+   "s": "",
+   "en": "steps. Now let's move on to what constitutes a ramen. There are three essential components in ramen: the soup, the noodles,",
+   "zh": "步驟。現在我們來看看拉麵是由什麼構成的。拉麵有三個不可少的部分：湯、麵，"
+  },
+  {
+   "s": "",
+   "en": "and the toppings. And the most important of all is soup. If I'm soup,",
+   "zh": "還有配料。其中最重要的是湯。如果我是湯，"
+  },
+  {
+   "s": "",
+   "en": "he's umami. I can't exist without you, baby.",
+   "zh": "他就是鮮味。寶貝，沒有你我活不下去。"
+  },
+  {
+   "s": "",
+   "en": "Umami is the satisfying taste of protein from amino acids. Amino acids exist in many of our favorite foods, like tomatoes,",
+   "zh": "鮮味是胺基酸帶來的那種讓人滿足的蛋白質味道。胺基酸存在於很多我們愛吃的食物裡，像番茄、"
+  },
+  {
+   "s": "",
+   "en": "parmesan cheese, mushrooms, and even in Flamin' Hot Cheetos. But think of umami",
+   "zh": "帕瑪森起司、香菇，甚至辣味奇多。不過你可以把鮮味"
+  },
+  {
+   "s": "",
+   "en": "as the Powerpuff Girls. It's composed of three amino acids. Think of Buttercup as inosinic,",
+   "zh": "想成飛天小女警。它由三種胺基酸組成。把毛毛想成肌苷酸，"
+  },
+  {
+   "s": "",
+   "en": "Blossom as glutamic, and Bubbles as guanylic.",
+   "zh": "花花是麩胺酸，泡泡是鳥苷酸。"
+  },
+  {
+   "s": "",
+   "en": "Depending on the different type of amino acid ratio, you'll achieve a different umami taste in the broth: glutamic acid",
+   "zh": "依照不同胺基酸的比例，湯頭會有不同的鮮味：麩胺酸"
+  },
+  {
+   "s": "",
+   "en": "coming from kelp, vegetables, or fermented food, inosinic",
+   "zh": "來自昆布、蔬菜或發酵食品，肌苷"
+  },
+  {
+   "s": "",
+   "en": "acid from fish and meat, and guanylic acid from shiitake mushrooms.",
+   "zh": "酸來自魚和肉，鳥苷酸則來自香菇。"
+  },
+  {
+   "s": "",
+   "en": "The correct ratio of these amino acids will yield you that umami flavor that gets bolder",
+   "zh": "這些胺基酸的比例對了，就會給你那種鮮味，而且會變得更濃"
+  },
+  {
+   "s": "",
+   "en": "exponentially when you combine them, versus using only one type of umami. And the ramen soup consists of three components:",
+   "zh": "是成倍增加，當你把它們混在一起，而不是只用一種鮮味。拉麵的湯由三個部分組成："
+  },
+  {
+   "s": "",
+   "en": "the broth, dashi, the sauce, tare, and the seasoning oil called koumiyu. Broth, dashi, is made up of water and a combination",
+   "zh": "高湯（dashi）、醬汁（tare），還有叫做香味油的調味油。高湯是用水加上各種組合"
+  },
+  {
+   "s": "",
+   "en": "of pork bone, beef bone, chicken bone, bonito, kombu, mushroom, or scallops, and the umami element is very important.",
+   "zh": "像是豬骨、牛骨、雞骨、鰹魚、昆布、香菇或干貝熬成，鮮味的元素非常重要。"
+  },
+  {
+   "s": "",
+   "en": "There are four main ramen soup bases, and the list is from thinnest to thickest in soup viscosity.",
+   "zh": "拉麵主要有四種湯底，下面從最稀到最濃排列。"
+  },
+  {
+   "s": "",
+   "en": "Shio is the lightest, which is the salt flavor,",
+   "zh": "鹽味最清淡，就是鹽的味道，"
+  },
+  {
+   "s": "",
+   "en": "shoyu, soy sauce, tonkotsu, simmered pork bone, and miso,",
+   "zh": "醬油味是用醬油，豚骨是燉煮的豬骨，還有味噌，"
+  },
+  {
+   "s": "",
+   "en": "fermented bean paste. And my personal favorite is shio, for its clean flavor. The tare: the purpose of the tare",
+   "zh": "也就是發酵的豆醬。我個人最愛鹽味，因為味道很乾淨。醬汁（tare）：醬汁的用途"
+  },
+  {
+   "s": "",
+   "en": "is to give the soup its salty taste.",
+   "zh": "是給湯鹹味。"
+  },
+  {
+   "s": "",
+   "en": "There are many types of tare: soy sauce, salt, miso, and the chefs choose tare based on the broth they're making.",
+   "zh": "醬汁有很多種：醬油、鹽、味噌，師傅會依照他們熬的高湯來選醬汁。"
+  },
+  {
+   "s": "",
+   "en": "For example, if the broth is a light one, you pick a salt tare to match the plain and simple",
+   "zh": "比如說，如果高湯是清淡的，就選鹽味醬汁，搭配那種清爽簡單"
+  },
+  {
+   "s": "",
+   "en": "style of the broth, but if the broth is thick, you use a thicker sauce like miso or soy in order to create",
+   "zh": "的高湯風格；但如果高湯很濃，就用比較濃的醬，像味噌或醬油，來做出"
+  },
+  {
+   "s": "",
+   "en": "a thick and creamy soup base. The koumiyu, the seasoning oil that gives ramen its flavor and aroma.",
+   "zh": "濃郁又滑順的湯底。香味油，就是給拉麵味道和香氣的調味油。"
+  },
+  {
+   "s": "",
+   "en": "Using koumiyu keeps the ramen hot because it covers the surface of the soup, trapping the heat inside.",
+   "zh": "用香味油能讓拉麵保持熱度，因為它蓋住湯的表面，把熱鎖在裡面。"
+  },
+  {
+   "s": "",
+   "en": "Noodles. Ramen noodles are yellow, slippery,",
+   "zh": "麵條。拉麵的麵是黃色的、滑溜的、"
+  },
+  {
+   "s": "",
+   "en": "springy, a little chewy, but with a little bit of bite. And the answer to why these noodles react this way",
+   "zh": "有彈性、有點Ｑ，但又有一點嚼勁。這些麵之所以會這樣，"
+  },
+  {
+   "s": "",
+   "en": "is because of kansui. Kansui is an alkaline solution,",
+   "zh": "是因為鹼水。鹼水是一種鹼性溶液，"
+  },
+  {
+   "s": "",
+   "en": "usually sodium carbonate or potassium carbonate, and it gives the noodles its distinct characteristics.",
+   "zh": "通常是碳酸鈉或碳酸鉀，它讓麵條有獨特的特性。"
+  },
+  {
+   "s": "",
+   "en": "And whether the noodles are made by hand or machine, the noodle texture and thickness is chosen based on the cohesiveness",
+   "zh": "不管麵是手工做還是機器做，麵的口感和粗細都是依照"
+  },
+  {
+   "s": "",
+   "en": "of the broth. Toppings. The king of all toppings is definitely",
+   "zh": "高湯的濃稠度來選。配料。所有配料之王絕對是"
+  },
+  {
+   "s": "",
+   "en": "chashu. Chashu is a thinly sliced piece of braised pork. It can look like this, or this, or this. And if chashu",
+   "zh": "叉燒。叉燒是切成薄片的滷豬肉。它可能長這樣、這樣或這樣。如果叉燒"
+  },
+  {
+   "s": "",
+   "en": "is king, the queen of the ramen bowl is definitely ajitama,",
+   "zh": "是國王，那拉麵碗裡的皇后絕對是溏心蛋，"
+  },
+  {
+   "s": "",
+   "en": "and ajitama is a marinated ramen egg. The yolk should not be overcooked,",
+   "zh": "溏心蛋是醃過的拉麵蛋。蛋黃不能煮過頭，"
+  },
+  {
+   "s": "",
+   "en": "but not too runny, so it doesn't impede with the broth. Menma is fermented bamboo shoots. Shiraga",
+   "zh": "但也不能太稀，才不會影響到湯。筍乾是發酵過的竹筍。白髮蔥"
+  },
+  {
+   "s": "",
+   "en": "is the white part of the leek that's thinly sliced. Aonegi",
+   "zh": "是把蔥白切成細絲。青蔥"
+  },
+  {
+   "s": "",
+   "en": "is the green part of the green onions. And the toppings are endless, and you can really customize to whatever",
+   "zh": "是蔥的綠色部分。配料多到數不完，你真的可以照自己"
+  },
+  {
+   "s": "",
+   "en": "you like and what is in season.",
+   "zh": "喜歡的、還有當季的東西來客製。"
+  },
+  {
+   "s": "",
+   "en": "And that's pretty much it. Enough talking, now let's start",
+   "zh": "大概就這樣。說夠了，我們開始"
+  },
+  {
+   "s": "",
+   "en": "cooking. The version that we'll be making today is one that's inspired by the Michelin-star ramen shop Ginza Hachigo.",
+   "zh": "做菜吧。今天要做的版本，靈感來自米其林星級拉麵店「銀座八五」。"
+  },
+  {
+   "s": "",
+   "en": "What's really special about them is that the chef uses a French-style",
+   "zh": "他們最特別的地方，是師傅用一種法式"
+  },
+  {
+   "s": "",
+   "en": "technique called consomme to make the ramen broth, and I'm going to try and recreate it so that you can get",
+   "zh": "技法叫清湯（consommé）來做拉麵高湯，我要試著重現，讓你可以做出"
+  },
+  {
+   "s": "",
+   "en": "a Michelin-starred ramen-ish recipe",
+   "zh": "米其林星級風格的拉麵食譜"
+  },
+  {
+   "s": "",
+   "en": "at home. Not as much as you'd think, huh? It's not about the size of the boat, it's about how you rock",
+   "zh": "在家裡。沒你想的那麼多，對吧？重點不是船有多大，而是你怎麼搖"
+  },
+  {
+   "s": "",
+   "en": "it. Cut the tail off, and then",
+   "zh": "它。把尾巴切掉，然後"
+  },
+  {
+   "s": "",
+   "en": "release the skin. And why are we doing this? All of this is to prevent the broth from",
+   "zh": "把皮剝開。我們為什麼要這樣做？這一切都是為了防止高湯"
+  },
+  {
+   "s": "",
+   "en": "emulsifying. You know my name, Big D, Dubby Doo.",
+   "zh": "乳化變混濁。你知道我的名字，大 D，嘟比嘟。"
+  },
+  {
+   "s": "",
+   "en": "You cheat on me, you're dead.",
+   "zh": "你敢背叛我，你就死定了。"
+  },
+  {
+   "s": "",
+   "en": "Kevin, you need to treat broth",
+   "zh": "Kevin，你要把高湯"
+  },
+  {
+   "s": "",
+   "en": "like a first date. The first 30 minutes determines",
+   "zh": "當成第一次約會。前 30 分鐘決定"
+  },
+  {
+   "s": "",
+   "en": "everything. This is going to go overnight,",
+   "zh": "一切。這要熬一整晚，"
+  },
+  {
+   "s": "",
+   "en": "so I'm just going to top it off with more water",
+   "zh": "所以我再多加點水補滿，"
+  },
+  {
+   "s": "",
+   "en": "so that it doesn't run out. Good morning!",
+   "zh": "才不會燒乾。早安！"
+  },
+  {
+   "s": "",
+   "en": "Stock is looking very nice. It's really reduced down a lot. Looks so",
+   "zh": "高湯看起來很棒。收汁收了很多。看起來好"
+  },
+  {
+   "s": "",
+   "en": "beautiful, clear, golden, beautiful. A little bit of fat floating to the top, but it's not cloudy.",
+   "zh": "漂亮，清澈、金黃，好美。上面浮著一點點油，但一點都不混濁。"
+  },
+  {
+   "s": "",
+   "en": "And we're going to reduce this bad boy by 2/3 to get even more concentrated",
+   "zh": "我們要把這傢伙再收掉三分之二，讓它變得更濃"
+  },
+  {
+   "s": "",
+   "en": "chicken flavors. This is going to be really",
+   "zh": "的雞肉味。這會非常"
+  },
+  {
+   "s": "",
+   "en": "good. Essentially, it's like a cold brew, but for broth.",
+   "zh": "好吃。基本上它就像冷萃咖啡，只是換成高湯。"
+  },
+  {
+   "s": "",
+   "en": "And cold soaking it, it really",
+   "zh": "用冷泡的方式，真的"
+  },
+  {
+   "s": "",
+   "en": "captures that aroma much better than boiling it, for example. So if you have time, this is great, but if you don't,",
+   "zh": "比用煮的更能抓住香氣。所以你有時間的話很棒，沒有的話"
+  },
+  {
+   "s": "",
+   "en": "then it's fine. Whoo, it is cold-soaked dashi.",
+   "zh": "也沒關係。哇，這是冷泡的高湯。"
+  },
+  {
+   "s": "",
+   "en": "Look at how fat everything got.",
+   "zh": "你看所有東西都泡得好胖。"
+  },
+  {
+   "s": "",
+   "en": "Juicy boy. Let's blend this up. Pick up the hurricane,",
+   "zh": "多汁的傢伙。我們把它打碎。拿起颶風，"
+  },
+  {
+   "s": "",
+   "en": "pick up the hurricane. 100 g of salt goes in. Kombu, shiitake,",
+   "zh": "拿起颶風。放 100 公克的鹽。昆布、香菇、"
+  },
+  {
+   "s": "",
+   "en": "katsuobushi, all those amino-acid-rich components are incorporated",
+   "zh": "柴魚，這些富含胺基酸的材料全都融合"
+  },
+  {
+   "s": "",
+   "en": "into this sauce. The solids and the liquids are going to separate once frozen, and we're just going to use",
+   "zh": "進這個醬汁裡。冷凍之後，固體和液體會分開，我們只要用"
+  },
+  {
+   "s": "",
+   "en": "the bottom part, which is going to be our",
+   "zh": "下面那一層，那就是我們的"
+  },
+  {
+   "s": "",
+   "en": "tare. It's going in the freezer overnight, and I'll show you how we clarify it",
+   "zh": "醬汁。它要放進冷凍庫一整晚，我會示範怎麼把它變清澈，"
+  },
+  {
+   "s": "",
+   "en": "tomorrow. It needs to finish dripping off, but this is more than enough for our",
+   "zh": "明天。它還要再滴完，不過這已經夠我們"
+  },
+  {
+   "s": "",
+   "en": "sauce. This is golden. It tastes",
+   "zh": "做醬汁了。這是金黃色的。嚐起來"
+  },
+  {
+   "s": "",
+   "en": "like soy sauce, but much richer in seafood flavor,",
+   "zh": "像醬油，但海鮮味濃很多，"
+  },
+  {
+   "s": "",
+   "en": "and this is our natural MSG.",
+   "zh": "這就是我們天然的味精。"
+  },
+  {
+   "s": "",
+   "en": "You can really use this instead of soy sauce, even if you're making sauces that are lighter in color but you want that soy",
+   "zh": "你真的可以用它取代醬油，就算你做的醬顏色比較淡，但你想要那個醬油"
+  },
+  {
+   "s": "",
+   "en": "sauce flavor. This is it, this is it,",
+   "zh": "的味道，用這個就對了，就是它，"
+  },
+  {
+   "s": "",
+   "en": "kiddos. And I just chopped this up to help release the fat better. A little bit of water and oil,",
+   "zh": "孩子們。我把這個剁碎，幫助油更好釋放出來。加一點水和油，"
+  },
+  {
+   "s": "",
+   "en": "and you add the water to allow the chicken to completely render out the fat without burning. We're going to let it",
+   "zh": "加水是為了讓雞肉能完全把油逼出來而不會燒焦。我們讓水"
+  },
+  {
+   "s": "",
+   "en": "evaporate. This is just the chicken fat rendering. I'm going to let it sit. This is going to be really, really good.",
+   "zh": "蒸發掉。這就是雞油正在被逼出來。我讓它放著。這會非常非常好吃。"
+  },
+  {
+   "s": "",
+   "en": "Koumiyu, the seasoning oil for the ramen. And this relish, don't throw it out. I love using it for dumplings.",
+   "zh": "香味油，拉麵用的調味油。還有這個剩下的料，不要丟掉。我很愛拿它來包餃子。"
+  },
+  {
+   "s": "",
+   "en": "It's so good, super aromatic, full of umami, and the garlic and the leek is just punching through. This is really, really nice.",
+   "zh": "超好吃，超香，充滿鮮味，大蒜和蔥的味道直接衝出來。這真的非常非常棒。"
+  },
+  {
+   "s": "",
+   "en": "This is completely dried. I'm going to add in some salt,",
+   "zh": "這已經完全乾了。我要加一點鹽，"
+  },
+  {
+   "s": "",
+   "en": "blitz it, and we are going to have some chicken skin",
+   "zh": "打碎，這樣我們就有雞皮"
+  },
+  {
+   "s": "",
+   "en": "salt to put on top of our chashu.",
+   "zh": "鹽，可以撒在叉燒上。"
+  },
+  {
+   "s": "",
+   "en": "Oh, it's going to be so good.",
+   "zh": "喔，這會超好吃。"
+  },
+  {
+   "s": "",
+   "en": "So excited. Another very important step to making ramen is get so exhausted",
+   "zh": "好興奮。做拉麵另一個非常重要的步驟，就是累到不行"
+  },
+  {
+   "s": "",
+   "en": "that you order pizza as an",
+   "zh": "累到要叫披薩當"
+  },
+  {
+   "s": "",
+   "en": "intermission. Yeah, the same thing for that Ms read to thought at your school morning, you",
+   "zh": "中場休息。對，一樣的事情，（聽不清楚的閒聊）你"
+  },
+  {
+   "s": "",
+   "en": "didn't? Yeah. What we're doing is creating an alkaline solution.",
+   "zh": "沒有嗎？對。我們現在要做的是鹼性溶液。"
+  },
+  {
+   "s": "",
+   "en": "We have our sodium carbonate, and we're going to dissolve it in water along with some salt,",
+   "zh": "我們有碳酸鈉，要把它和一點鹽一起溶進水裡，"
+  },
+  {
+   "s": "",
+   "en": "mixing it slowly into the dry mix, hydrating it slowly.",
+   "zh": "慢慢拌進乾粉裡，讓它慢慢吸水。"
+  },
+  {
+   "s": "",
+   "en": "And this dough is going to be much drier than most of the noodles you've probably worked with before,",
+   "zh": "這個麵團會比你以前做過的大部分麵團乾很多，"
+  },
+  {
+   "s": "",
+   "en": "but trust the process. It's not going to be cohesive, and that's okay. I'm here to be your emotional support",
+   "zh": "但是要相信過程。它不會黏成一團，沒關係。我在這裡當你的情緒支持"
+  },
+  {
+   "s": "",
+   "en": "guide. So at this point, we want to transfer this into a Ziploc bag,",
+   "zh": "嚮導。所以這時候我們要把它裝進夾鏈袋，"
+  },
+  {
+   "s": "",
+   "en": "and you want to make sure all the air gets out,",
+   "zh": "而且要確定空氣全部擠出來，"
+  },
+  {
+   "s": "",
+   "en": "and we let this rest for 30",
+   "zh": "然後讓它靜置 30"
+  },
+  {
+   "s": "",
+   "en": "minutes. I'm going to step on it like you want to",
+   "zh": "分鐘。我要踩在上面，就像你想"
+  },
+  {
+   "s": "",
+   "en": "be. You can see the dough hydrating",
+   "zh": "被踩一樣。你可以看到麵團正在"
+  },
+  {
+   "s": "",
+   "en": "slowly. The corners, not so much, so I'm going to fold it on top of itself to really rest, strengthen",
+   "zh": "慢慢吸水。角落還沒那麼好，所以我要把它對折疊起來，讓它好好鬆弛、強化"
+  },
+  {
+   "s": "",
+   "en": "the gluten structure. Noodles, big boy portions.",
+   "zh": "麩質結構。麵條，大份量。"
+  },
+  {
+   "s": "",
+   "en": "And I'm just going to let this rest in the fridge and dry out a little bit.",
+   "zh": "我讓它在冰箱裡鬆弛，稍微乾一點。"
+  },
+  {
+   "s": "",
+   "en": "Now it's time for the king of ramen",
+   "zh": "現在輪到拉麵配料之王"
+  },
+  {
+   "s": "",
+   "en": "toppings, chashu. I'm Kevin, I like to touch my",
+   "zh": "叉燒了。我是 Kevin，我喜歡摸我的"
+  },
+  {
+   "s": "",
+   "en": "meat. The reason why we brown it is because it has more flavor,",
+   "zh": "肉。我們要把它煎上色，是因為這樣比較有味道，"
+  },
+  {
+   "s": "",
+   "en": "but it also helps retain the moisture inside the pork belly really well. It kind of acts as like a barrier,",
+   "zh": "而且也能把水分很好地鎖在五花肉裡面。它有點像一道屏障，"
+  },
+  {
+   "s": "",
+   "en": "to be like, no, you're not getting out of here. And now we want the internal temperature of this meat to be",
+   "zh": "像在說：不行，你別想跑出去。現在我們要讓這塊肉的中心溫度到"
+  },
+  {
+   "s": "",
+   "en": "60°, and we can achieve that by using this very simple",
+   "zh": "60 度，用這個很簡單的"
+  },
+  {
+   "s": "",
+   "en": "method. Sous vide really just means no air, and you don't need a fancy machine to do it. It's just",
+   "zh": "方法就能做到。舒肥其實就是沒有空氣，你不需要很高級的機器。只要"
+  },
+  {
+   "s": "",
+   "en": "understanding technique. I have a loaf tin right here.",
+   "zh": "懂得技巧就好。我這裡有一個吐司模，"
+  },
+  {
+   "s": "",
+   "en": "Put this in. I'm going to cover it with water and put something heavy so that this gets submerged",
+   "zh": "把它放進去。我要加水蓋過它，再壓個重物，讓它完全泡"
+  },
+  {
+   "s": "",
+   "en": "in, and we're ready to roll.",
+   "zh": "在水裡，然後就可以開始了。"
+  },
+  {
+   "s": "",
+   "en": "So we want to cool it down and gently bring it up to temperature before we serve the ramen, so this is going in the fridge",
+   "zh": "我們要先把它冷卻，上菜前再慢慢把溫度升上來，所以它要放進冰箱"
+  },
+  {
+   "s": "",
+   "en": "overnight to sleep. Wow, this sauce I'm going to keep for later. Slice this bad boy. Moment of",
+   "zh": "過一夜睡覺。哇，這個醬我要留著之後用。來切這傢伙。真相"
+  },
+  {
+   "s": "",
+   "en": "truth. Oh yeah, baby, look at that.",
+   "zh": "大白的時刻。喔耶，寶貝，你看。"
+  },
+  {
+   "s": "",
+   "en": "Beautiful. This helps centralize the yolk so that it's not tilting to one side, just for the first 3 minutes.",
+   "zh": "好漂亮。這能讓蛋黃保持在中間，不會偏到一邊，只要前 3 分鐘就好。"
+  },
+  {
+   "s": "",
+   "en": "Get an ice bath ready. Every egg has a pretty side and an ugly side, just like",
+   "zh": "準備一盆冰水。每顆蛋都有好看的一面和醜的一面，就像"
+  },
+  {
+   "s": "",
+   "en": "you. Ladies and gentlemen, this is everything we need to assemble",
+   "zh": "你們一樣。各位先生女士，這些就是我們組裝"
+  },
+  {
+   "s": "",
+   "en": "a ramen bowl. We have our soup",
+   "zh": "一碗拉麵需要的所有東西。我們有湯"
+  },
+  {
+   "s": "",
+   "en": "here, we have our alkaline noodles, we have the king of toppings,",
+   "zh": "在這裡，有鹼水麵，有配料之王"
+  },
+  {
+   "s": "",
+   "en": "chashu pork belly, ajitama, which is our soft-boiled eggs,",
+   "zh": "叉燒五花肉、溏心蛋，也就是我們的半熟蛋，"
+  },
+  {
+   "s": "",
+   "en": "our menma, our pickled bamboo shoots,",
+   "zh": "我們的筍乾，醃過的竹筍，"
+  },
+  {
+   "s": "",
+   "en": "aonegi, our green onion leek tops sliced thinly,",
+   "zh": "青蔥，就是切成細絲的蔥綠，"
+  },
+  {
+   "s": "",
+   "en": "chicken salt to garnish the chashu",
+   "zh": "雞皮鹽，用來點綴叉燒，"
+  },
+  {
+   "s": "",
+   "en": "with crispy chicken skin and salt.",
+   "zh": "裡面有酥脆的雞皮和鹽。"
+  },
+  {
+   "s": "",
+   "en": "Ramen, assemble! Once the water starts boiling, the chashu",
+   "zh": "拉麵，集合！水一滾，叉燒"
+  },
+  {
+   "s": "",
+   "en": "is going into the oven for a quick reheat.",
+   "zh": "就要進烤箱快速回溫。"
+  },
+  {
+   "s": "",
+   "en": "It's at 150°, just to heat it up. When the water is piping, boiling,",
+   "zh": "150 度，只是加熱一下。等水大滾的時候，"
+  },
+  {
+   "s": "",
+   "en": "we're going to boil our noodles.",
+   "zh": "我們就來煮麵。"
+  },
+  {
+   "s": "",
+   "en": "And while the noodles are boiling,",
+   "zh": "趁麵在煮的時候，"
+  },
+  {
+   "s": "",
+   "en": "I'm going to quickly heat up the",
+   "zh": "我要快速加熱一下"
+  },
+  {
+   "s": "",
+   "en": "bowl. Good. And let's season the",
+   "zh": "碗。好。我們來調"
+  },
+  {
+   "s": "",
+   "en": "broth. Our shoyu tare, two tablespoons. Broth.",
+   "zh": "湯。我們的醬油醬汁，兩大匙。高湯。"
+  },
+  {
+   "s": "",
+   "en": "Beautiful. Noodles are ready to come out.",
+   "zh": "漂亮。麵可以起鍋了。"
+  },
+  {
+   "s": "",
+   "en": "Give it some air to cool it down.",
+   "zh": "讓它透透氣降溫一下。"
+  },
+  {
+   "s": "",
+   "en": "Gently drop the ramen noodles into",
+   "zh": "輕輕把拉麵放進"
+  },
+  {
+   "s": "",
+   "en": "the broth. She's gorgeous, isn't she? The clear broth,",
+   "zh": "湯裡。她很美吧？清澈的湯、"
+  },
+  {
+   "s": "",
+   "en": "the menma, the slightly pink chashu,",
+   "zh": "筍乾、微微粉紅的叉燒、"
+  },
+  {
+   "s": "",
+   "en": "and the bouncy egg, and aonegi",
+   "zh": "還有彈嫩的蛋，青蔥"
+  },
+  {
+   "s": "",
+   "en": "in the center. I'm getting emotional.",
+   "zh": "放中間。我快感動哭了。"
+  },
+  {
+   "s": "",
+   "en": "First things first, the broth. It's so savory",
+   "zh": "首先是湯。好鹹香"
+  },
+  {
+   "s": "",
+   "en": "and umami-rich. The noodles are so bouncy and chewy,",
+   "zh": "鮮味好濃。麵條好彈好Ｑ，"
+  },
+  {
+   "s": "",
+   "en": "and they have this, like, perfect",
+   "zh": "而且有那種，完美的"
+  },
+  {
+   "s": "",
+   "en": "slippability factor. It's just kind of",
+   "zh": "滑溜感。就是有點"
+  },
+  {
+   "s": "",
+   "en": "like... and it feels so nice, so bouncy, very different from",
+   "zh": "像……感覺好棒，好有彈性，跟"
+  },
+  {
+   "s": "",
+   "en": "pasta. My menma is perfectly pickled.",
+   "zh": "義大利麵很不一樣。我的筍乾醃得剛剛好。"
+  },
+  {
+   "s": "",
+   "en": "It's time for the king of toppings,",
+   "zh": "輪到配料之王了，"
+  },
+  {
+   "s": "",
+   "en": "chashu. Look at this, it's buttery.",
+   "zh": "叉燒。你看，它像奶油一樣。"
+  },
+  {
+   "s": "",
+   "en": "It just melts in your mouth.",
+   "zh": "入口即化。"
+  },
+  {
+   "s": "",
+   "en": "So soft and tender, but they still have a nice",
+   "zh": "好軟好嫩，但還是有很好的"
+  },
+  {
+   "s": "",
+   "en": "bite. So ooey and gooey. Little bit of menma,",
+   "zh": "嚼勁。軟綿綿又黏糊糊。吃一點筍乾，"
+  },
+  {
+   "s": "",
+   "en": "because everything else in this ramen is very lightly salted.",
+   "zh": "因為這碗拉麵其他東西都很淡。"
+  },
+  {
+   "s": "",
+   "en": "Having a soft-boiled egg not coated in soy sauce is actually really nice. It complements, like, some of the milder",
+   "zh": "吃一顆沒有泡醬油的半熟蛋其實很不錯。它跟拉麵裡一些比較溫和的"
+  },
+  {
+   "s": "",
+   "en": "flavors of the ramen. I hope this video was helpful, especially for people who are",
+   "zh": "味道很搭。希望這支影片對你有幫助，特別是"
+  },
+  {
+   "s": "",
+   "en": "big lovers of ramen like me, or if you're visiting Japan, or if you just want to learn more about",
+   "zh": "跟我一樣超愛拉麵的人，或是你要去日本玩，或是你只是想多學一點"
+  },
+  {
+   "s": "",
+   "en": "cooking. Thank you so much for watching,",
+   "zh": "做菜。非常謝謝你收看，"
+  },
+  {
+   "s": "",
+   "en": "and, uh, see you next time.",
+   "zh": "嗯，下次見。"
+  },
+  {
+   "s": "",
+   "en": "Bye-bye! Doo doy doy dooy",
+   "zh": "掰掰！嘟嘟嘟嘟"
+  },
+  {
+   "s": "",
+   "en": "be.",
+   "zh": "比。"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where did Chinese immigrants first sell noodle soup in Japan?",
+   "options": [
+    "In Tokyo's train stations",
+    "In Yokohama's Chinatown",
+    "In Sapporo's ski resorts",
+    "In Fukuoka's harbor"
+   ],
+   "answer": 1,
+   "line": 11,
+   "why": "她說中國移民在日本的中華街橫濱賣帶湯的麵，拉麵從那裡開始流行。"
+  },
+  {
+   "q": "What are the three essential parts of ramen?",
+   "options": [
+    "Rice, meat, and sauce",
+    "Eggs, oil, and salt",
+    "Soup, noodles, and toppings",
+    "Broth, pizza, and tea"
+   ],
+   "answer": 2,
+   "line": 20,
+   "why": "她說拉麵有三個不可少的部分：湯、麵和配料。"
+  },
+  {
+   "q": "Why does the seasoning oil keep the ramen hot?",
+   "options": [
+    "It covers the soup and traps the heat",
+    "It makes the bowl thicker",
+    "It is heated to 150 degrees",
+    "It adds more salt to the soup"
+   ],
+   "answer": 0,
+   "line": 43,
+   "why": "香味油蓋住湯的表面，把熱鎖在裡面，所以拉麵比較不會變涼。"
+  },
+  {
+   "q": "What does she say about making the noodle dough?",
+   "options": [
+    "It should be very wet and sticky",
+    "It needs a fancy machine",
+    "It must be cooked overnight",
+    "It is drier than most doughs, so trust the process"
+   ],
+   "answer": 3,
+   "line": 109,
+   "why": "她說這個麵團比一般的乾很多、不會黏成一團，但要相信過程。"
+  },
+  {
+   "q": "How does she describe the chashu when she tastes it?",
+   "options": [
+    "Too salty and hard",
+    "Soft and tender, but still has a nice bite",
+    "Cold and dry",
+    "Spicy and crispy"
+   ],
+   "answer": 1,
+   "line": 165,
+   "why": "她說叉燒入口即化、又軟又嫩，但還是有很好的嚼勁。"
+  }
+ ],
+ "words": [
+  {
+   "w": "milestone",
+   "pos": "名詞",
+   "zh": "里程碑、重要階段",
+   "ex1": "In 1958, a key milestone for ramen was the invention",
+   "line": 17,
+   "ex2": "Passing the customer audit was a big milestone for our QA team.",
+   "ex2zh": "通過客戶稽核是我們品保團隊的重要里程碑。",
+   "toeic": true,
+   "hook": "mile 英里＋stone 石頭：路邊標示走了幾英里的石碑＝里程碑",
+   "img": "pic/word_0.png",
+   "pic": "a happy team of office workers raising their hands and cheering together around a desk"
+  },
+  {
+   "w": "essential",
+   "pos": "形容詞",
+   "zh": "不可少的、必要的",
+   "ex1": "There are three essential components in ramen…",
+   "line": 20,
+   "ex2": "Safety glasses are essential on the production line.",
+   "ex2zh": "在產線上，護目鏡是必備的。",
+   "toeic": true,
+   "hook": "essence 精華＋ial：是精華、少不了的＝必要的",
+   "img": "pic/word_1.png",
+   "pic": "a factory worker putting on safety glasses and gloves before starting work"
+  },
+  {
+   "w": "customize",
+   "pos": "動詞",
+   "zh": "客製化、依需求調整",
+   "ex1": "…the toppings are endless, and you can really customize to whatever",
+   "line": 55,
+   "ex2": "We can customize the test report for each customer.",
+   "ex2zh": "我們可以依每個客戶調整測試報告。",
+   "toeic": true,
+   "hook": "custom（顧客的習慣）＋ize 動詞：照顧客的需要做＝客製化",
+   "img": "pic/word_2.png",
+   "pic": "a person choosing toppings and adding them one by one into a bowl of noodles"
+  },
+  {
+   "w": "dissolve",
+   "pos": "動詞",
+   "zh": "溶解",
+   "ex1": "…we're going to dissolve it in water along with some salt…",
+   "line": 106,
+   "ex2": "Dissolve the powder in water before cleaning the boards.",
+   "ex2zh": "清洗電路板前，先把粉末溶在水裡。",
+   "toeic": false,
+   "hook": "dis 分開＋solve 鬆開：鬆開散掉在水裡＝溶解",
+   "img": "pic/word_3.png",
+   "pic": "a person stirring white powder into a clear glass of water with a spoon"
+  },
+  {
+   "w": "retain",
+   "pos": "動詞",
+   "zh": "保留、留住",
+   "ex1": "…it also helps retain the moisture inside the pork belly…",
+   "line": 121,
+   "ex2": "We need to retain test records for five years.",
+   "ex2zh": "測試紀錄我們要保留五年。",
+   "toeic": true,
+   "hook": "re 往回＋tain 拿住（contain 也有）：拉回來抓住＝保留",
+   "img": "pic/word_4.png",
+   "pic": "a person carefully carrying a full bucket of water with both hands, walking slowly so no water spills"
+  }
+ ],
+ "gloss": {
+  "achieve": [
+   "動詞",
+   "達到、做出",
+   "完成",
+   "We achieved our quality target this month.",
+   "我們這個月達成品質目標。"
+  ],
+  "acid": [
+   "名詞",
+   "酸",
+   "酸性的",
+   "This acid can damage your skin.",
+   "這種酸會傷皮膚。"
+  ],
+  "acids": [
+   "名詞",
+   "酸（複數）",
+   "",
+   "Some acids are used to clean metal.",
+   "有些酸用來清潔金屬。"
+  ],
+  "acts": [
+   "動詞",
+   "起……作用（act 的第三人稱）",
+   "表演",
+   "The coating acts as a shield.",
+   "這層塗層有保護作用。"
+  ],
+  "actually": [
+   "副詞",
+   "其實、實際上",
+   "",
+   "Actually, the test passed.",
+   "其實測試有過。"
+  ],
+  "add": [
+   "動詞",
+   "加入",
+   "增加",
+   "Add some sugar to the tea.",
+   "在茶裡加點糖。"
+  ],
+  "adds": [
+   "動詞",
+   "加入（add 的第三人稱）",
+   "增加",
+   "This step adds extra cost.",
+   "這個步驟會增加成本。"
+  ],
+  "air": [
+   "名詞",
+   "空氣",
+   "空中",
+   "Let some fresh air into the room.",
+   "讓房間透透氣。"
+  ],
+  "ajitama": [
+   "名詞",
+   "溏心蛋（日式醃漬拉麵蛋）",
+   "",
+   "I always order extra ajitama.",
+   "我都會多點一顆溏心蛋。"
+  ],
+  "alkaline": [
+   "形容詞",
+   "鹼性的",
+   "",
+   "This cleaner is alkaline.",
+   "這種清潔劑是鹼性的。"
+  ],
+  "allow": [
+   "動詞",
+   "讓、使能夠",
+   "允許",
+   "Allow the glue to dry for an hour.",
+   "讓膠乾一個小時。"
+  ],
+  "allowed": [
+   "動詞",
+   "讓……能夠（allow 的過去式）",
+   "允許",
+   "The new tool allowed us to work faster.",
+   "新工具讓我們做得更快。"
+  ],
+  "alone": [
+   "副詞",
+   "光是、單單",
+   "獨自",
+   "Last month alone, we got 20 orders.",
+   "光是上個月就接到 20 張訂單。"
+  ],
+  "along": [
+   "介系詞・副詞",
+   "（along with）連同",
+   "沿著",
+   "Send the report along with the photos.",
+   "把報告連同照片一起寄。"
+  ],
+  "also": [
+   "副詞",
+   "也",
+   "",
+   "She also speaks Japanese.",
+   "她也會說日文。"
+  ],
+  "am": [
+   "動詞",
+   "是（be 用於 I）",
+   "",
+   "I am ready to start.",
+   "我準備好開始了。"
+  ],
+  "amino": [
+   "形容詞",
+   "（amino acid）胺基酸的",
+   "",
+   "Eggs are rich in amino acids.",
+   "蛋富含胺基酸。"
+  ],
+  "ando": [
+   "人名",
+   "安藤（安藤百福，泡麵發明人）",
+   "",
+   "Ando invented instant noodles.",
+   "安藤發明了泡麵。"
+  ],
+  "another": [
+   "形容詞",
+   "另一個",
+   "",
+   "Can I have another cup?",
+   "可以再給我一杯嗎？"
+  ],
+  "answer": [
+   "名詞",
+   "答案、原因",
+   "回答",
+   "I don't know the answer.",
+   "我不知道答案。"
+  ],
+  "anyone": [
+   "代名詞",
+   "任何人",
+   "",
+   "Anyone can join the class.",
+   "任何人都可以來上課。"
+  ],
+  "aonegi": [
+   "名詞",
+   "青蔥（日文，蔥綠的部分）",
+   "",
+   "Put some aonegi on top.",
+   "上面放一點青蔥。"
+  ],
+  "aroma": [
+   "名詞",
+   "香氣",
+   "",
+   "I love the aroma of fresh coffee.",
+   "我愛現煮咖啡的香氣。"
+  ],
+  "aromatic": [
+   "形容詞",
+   "很香的",
+   "",
+   "This tea is very aromatic.",
+   "這茶很香。"
+  ],
+  "as": [
+   "介系詞・連接詞",
+   "當作、像",
+   "當……時",
+   "He works as an engineer.",
+   "他是工程師。"
+  ],
+  "assemble": [
+   "動詞",
+   "組裝、集合",
+   "聚集",
+   "We assemble the parts by hand.",
+   "我們用手組裝零件。"
+  ],
+  "audit": [
+   "名詞",
+   "稽核",
+   "查帳",
+   "The customer audit is next week.",
+   "客戶稽核在下週。"
+  ],
+  "baby": [
+   "名詞",
+   "寶貝（親暱稱呼）",
+   "嬰兒",
+   "The baby is sleeping.",
+   "寶寶在睡覺。"
+  ],
+  "bag": [
+   "名詞",
+   "袋子",
+   "",
+   "Put the parts in a plastic bag.",
+   "把零件放進塑膠袋。"
+  ],
+  "bamboo": [
+   "名詞",
+   "竹子",
+   "",
+   "Pandas eat bamboo.",
+   "熊貓吃竹子。"
+  ],
+  "barrier": [
+   "名詞",
+   "屏障、阻隔",
+   "障礙",
+   "Language can be a barrier at work.",
+   "語言可能是工作上的障礙。"
+  ],
+  "base": [
+   "名詞",
+   "（湯）底",
+   "基礎",
+   "This sauce has a tomato base.",
+   "這個醬是番茄底。"
+  ],
+  "based": [
+   "動詞",
+   "（based on）根據",
+   "以……為基地",
+   "The price is based on quantity.",
+   "價格依數量而定。"
+  ],
+  "bases": [
+   "名詞",
+   "（湯）底（複數）",
+   "基礎",
+   "We tried three soup bases.",
+   "我們試了三種湯底。"
+  ],
+  "bath": [
+   "名詞",
+   "（ice bath）冰水浴",
+   "洗澡",
+   "I take a bath every night.",
+   "我每晚泡澡。"
+  ],
+  "bean": [
+   "名詞",
+   "豆子",
+   "",
+   "Coffee beans smell great.",
+   "咖啡豆很香。"
+  ],
+  "beef": [
+   "名詞",
+   "牛肉",
+   "",
+   "I'd like the beef noodles.",
+   "我要牛肉麵。"
+  ],
+  "being": [
+   "動詞",
+   "被（be 的進行式，用於被動）",
+   "存在",
+   "The order is being shipped now.",
+   "訂單正在出貨。"
+  ],
+  "belly": [
+   "名詞",
+   "（pork belly）五花肉",
+   "肚子",
+   "My belly is full.",
+   "我肚子好飽。"
+  ],
+  "better": [
+   "形容詞・副詞",
+   "更好（good/well 的比較級）",
+   "",
+   "This version works better.",
+   "這個版本比較好用。"
+  ],
+  "bit": [
+   "名詞",
+   "（a little bit）一點點",
+   "一小塊",
+   "Wait a bit, please.",
+   "請稍等一下。"
+  ],
+  "bite": [
+   "名詞",
+   "嚼勁",
+   "咬、一口",
+   "Can I have a bite?",
+   "可以給我咬一口嗎？"
+  ],
+  "blend": [
+   "動詞",
+   "用果汁機打碎",
+   "混合",
+   "Blend the fruit with milk.",
+   "把水果加牛奶打一打。"
+  ],
+  "blitz": [
+   "動詞",
+   "（用機器）快速打碎",
+   "閃電攻擊",
+   "Blitz the nuts for ten seconds.",
+   "把堅果打碎十秒。"
+  ],
+  "blossom": [
+   "人名",
+   "花花（飛天小女警角色）",
+   "花朵",
+   "The cherry blossoms are out.",
+   "櫻花開了。"
+  ],
+  "boards": [
+   "名詞",
+   "電路板（複數）",
+   "木板",
+   "Check the boards before packing.",
+   "包裝前檢查電路板。"
+  ],
+  "boat": [
+   "名詞",
+   "船",
+   "",
+   "We took a boat to the island.",
+   "我們坐船去島上。"
+  ],
+  "boil": [
+   "動詞",
+   "煮沸、用滾水煮",
+   "",
+   "Boil the water first.",
+   "先把水煮開。"
+  ],
+  "boiled": [
+   "形容詞",
+   "（soft-boiled）水煮的",
+   "",
+   "I had a boiled egg for breakfast.",
+   "我早餐吃了水煮蛋。"
+  ],
+  "boiling": [
+   "動詞・形容詞",
+   "正在滾、煮沸的",
+   "",
+   "The water is boiling.",
+   "水滾了。"
+  ],
+  "bolder": [
+   "形容詞",
+   "更濃烈的（bold 的比較級）",
+   "更大膽的",
+   "I want a bolder color.",
+   "我想要更鮮明的顏色。"
+  ],
+  "bone": [
+   "名詞",
+   "骨頭",
+   "",
+   "The dog is eating a bone.",
+   "狗在啃骨頭。"
+  ],
+  "bonito": [
+   "名詞",
+   "鰹魚",
+   "",
+   "Bonito flakes are used in Japanese soup.",
+   "日式湯會用柴魚片。"
+  ],
+  "born": [
+   "動詞",
+   "誕生（bear 的過去分詞）",
+   "",
+   "I was born in Taipei.",
+   "我在台北出生。"
+  ],
+  "bottom": [
+   "名詞",
+   "底部",
+   "",
+   "Read the note at the bottom.",
+   "看最下面的備註。"
+  ],
+  "bouncy": [
+   "形容詞",
+   "有彈性的、Ｑ彈的",
+   "",
+   "These rice balls are bouncy.",
+   "這些湯圓很Ｑ。"
+  ],
+  "bowl": [
+   "名詞",
+   "碗",
+   "",
+   "A bowl of rice, please.",
+   "請給我一碗飯。"
+  ],
+  "boy": [
+   "名詞",
+   "（bad boy／juicy boy）傢伙（口語）",
+   "男孩",
+   "That boy is my son.",
+   "那個男孩是我兒子。"
+  ],
+  "braised": [
+   "形容詞",
+   "滷的、燉的",
+   "",
+   "I love braised pork rice.",
+   "我愛滷肉飯。"
+  ],
+  "bread": [
+   "名詞",
+   "麵包",
+   "",
+   "I buy bread every morning.",
+   "我每天早上買麵包。"
+  ],
+  "brew": [
+   "名詞",
+   "（cold brew）冷萃",
+   "釀造",
+   "I ordered a cold brew.",
+   "我點了冷萃咖啡。"
+  ],
+  "bring": [
+   "動詞",
+   "（bring up）把（溫度）升上來",
+   "帶來",
+   "Please bring your laptop.",
+   "請帶你的筆電。"
+  ],
+  "broth": [
+   "名詞",
+   "高湯",
+   "",
+   "The broth is too salty.",
+   "湯頭太鹹了。"
+  ],
+  "brown": [
+   "動詞",
+   "煎上色、煎到焦黃",
+   "棕色",
+   "Brown the onions first.",
+   "先把洋蔥炒到焦黃。"
+  ],
+  "bubbles": [
+   "人名",
+   "泡泡（飛天小女警角色）",
+   "泡泡",
+   "The kids love blowing bubbles.",
+   "孩子們愛吹泡泡。"
+  ],
+  "burning": [
+   "動詞",
+   "燒焦",
+   "燃燒",
+   "Something is burning in the kitchen.",
+   "廚房有東西燒焦了。"
+  ],
+  "buttercup": [
+   "人名",
+   "毛毛（飛天小女警角色）",
+   "毛茛花",
+   "Buttercup is my favorite character.",
+   "毛毛是我最愛的角色。"
+  ],
+  "buttery": [
+   "形容詞",
+   "像奶油般滑嫩的",
+   "",
+   "This cake is so buttery.",
+   "這蛋糕奶油味好濃。"
+  ],
+  "bye": [
+   "感嘆詞",
+   "掰掰",
+   "",
+   "Bye, see you tomorrow.",
+   "掰掰，明天見。"
+  ],
+  "captures": [
+   "動詞",
+   "抓住（capture 的第三人稱）",
+   "捕捉",
+   "This photo captures the moment.",
+   "這張照片捕捉了那一刻。"
+  ],
+  "carbonate": [
+   "名詞",
+   "碳酸鹽",
+   "",
+   "Sodium carbonate is also called soda ash.",
+   "碳酸鈉又叫蘇打灰。"
+  ],
+  "center": [
+   "名詞",
+   "中間",
+   "",
+   "Put the table in the center.",
+   "把桌子放中間。"
+  ],
+  "centralize": [
+   "動詞",
+   "使集中在中間",
+   "集中管理",
+   "We centralize all the files on one server.",
+   "我們把所有檔案集中在一台伺服器。"
+  ],
+  "changes": [
+   "名詞",
+   "變化（複數）",
+   "改變",
+   "We made some changes to the design.",
+   "我們改了一些設計。"
+  ],
+  "characteristics": [
+   "名詞",
+   "特性（複數）",
+   "",
+   "Each material has different characteristics.",
+   "每種材料特性不同。"
+  ],
+  "chashu": [
+   "名詞",
+   "叉燒",
+   "",
+   "The chashu here is very soft.",
+   "這家的叉燒很軟。"
+  ],
+  "cheat": [
+   "動詞",
+   "（cheat on）背叛、劈腿",
+   "作弊",
+   "Don't cheat on the test.",
+   "考試不要作弊。"
+  ],
+  "cheese": [
+   "名詞",
+   "起司",
+   "",
+   "Add some cheese on top.",
+   "上面加點起司。"
+  ],
+  "cheetos": [
+   "名詞",
+   "奇多（零食品牌）",
+   "",
+   "The kids love Cheetos.",
+   "孩子們愛吃奇多。"
+  ],
+  "chef": [
+   "名詞",
+   "廚師、主廚",
+   "",
+   "The chef made a special dish.",
+   "主廚做了一道特別的菜。"
+  ],
+  "chefs": [
+   "名詞",
+   "廚師（複數）",
+   "",
+   "The chefs are busy tonight.",
+   "今晚廚師們很忙。"
+  ],
+  "chewy": [
+   "形容詞",
+   "有嚼勁的、Ｑ的",
+   "",
+   "This bread is chewy.",
+   "這麵包很有嚼勁。"
+  ],
+  "chicken": [
+   "名詞",
+   "雞肉",
+   "",
+   "I'll have the fried chicken.",
+   "我要炸雞。"
+  ],
+  "chinatown": [
+   "地名",
+   "中華街、唐人街",
+   "",
+   "We ate dumplings in Chinatown.",
+   "我們在唐人街吃餃子。"
+  ],
+  "chinese": [
+   "形容詞",
+   "中國的",
+   "",
+   "I'm learning Chinese cooking.",
+   "我在學中菜。"
+  ],
+  "choose": [
+   "動詞",
+   "選擇",
+   "",
+   "You can choose any color.",
+   "你可以選任何顏色。"
+  ],
+  "chopped": [
+   "動詞",
+   "剁碎（chop 的過去式）",
+   "切",
+   "I chopped the onions.",
+   "我把洋蔥切碎了。"
+  ],
+  "chosen": [
+   "動詞",
+   "被選（choose 的過去分詞）",
+   "",
+   "She was chosen as team leader.",
+   "她被選為組長。"
+  ],
+  "cities": [
+   "名詞",
+   "城市（複數）",
+   "",
+   "Big cities are busy.",
+   "大城市很忙碌。"
+  ],
+  "clarify": [
+   "動詞",
+   "把（湯）弄清澈",
+   "說明清楚",
+   "Can you clarify this point?",
+   "你可以把這點說清楚嗎？"
+  ],
+  "clean": [
+   "形容詞",
+   "乾淨的、清爽的",
+   "清潔",
+   "Keep your desk clean.",
+   "保持桌面乾淨。"
+  ],
+  "cleaning": [
+   "動詞",
+   "清洗",
+   "",
+   "I'm cleaning the kitchen.",
+   "我在打掃廚房。"
+  ],
+  "clear": [
+   "形容詞",
+   "清澈的",
+   "清楚的",
+   "The instructions are clear.",
+   "說明很清楚。"
+  ],
+  "cloudy": [
+   "形容詞",
+   "混濁的",
+   "多雲的",
+   "It's cloudy today.",
+   "今天多雲。"
+  ],
+  "coated": [
+   "動詞",
+   "裹上、塗上（coat 的過去分詞）",
+   "",
+   "The parts are coated with paint.",
+   "零件塗了一層漆。"
+  ],
+  "cohesive": [
+   "形容詞",
+   "黏在一起的",
+   "有凝聚力的",
+   "Our team is very cohesive.",
+   "我們團隊很有向心力。"
+  ],
+  "cohesiveness": [
+   "名詞",
+   "濃稠度、黏合度",
+   "凝聚力",
+   "Team cohesiveness improves results.",
+   "團隊凝聚力能提升成果。"
+  ],
+  "cold": [
+   "形容詞",
+   "冷的",
+   "",
+   "It's cold outside.",
+   "外面很冷。"
+  ],
+  "color": [
+   "名詞",
+   "顏色",
+   "",
+   "What color do you like?",
+   "你喜歡什麼顏色？"
+  ],
+  "combination": [
+   "名詞",
+   "組合",
+   "",
+   "This is a good combination.",
+   "這是很好的組合。"
+  ],
+  "combine": [
+   "動詞",
+   "結合、混在一起",
+   "",
+   "Combine the two files into one.",
+   "把兩個檔案合成一個。"
+  ],
+  "comfort": [
+   "名詞",
+   "（comfort food）療癒食物",
+   "安慰、舒適",
+   "Soup is my comfort food.",
+   "湯是我的療癒食物。"
+  ],
+  "coming": [
+   "動詞",
+   "來自（come 的進行式）",
+   "來",
+   "The parts are coming from Japan.",
+   "零件從日本來。"
+  ],
+  "complements": [
+   "動詞",
+   "搭配、相輔相成（complement 的第三人稱）",
+   "",
+   "The wine complements the food.",
+   "這酒跟菜很搭。"
+  ],
+  "completely": [
+   "副詞",
+   "完全地",
+   "",
+   "I completely forgot.",
+   "我完全忘了。"
+  ],
+  "components": [
+   "名詞",
+   "組成部分、成分",
+   "零件",
+   "Check all the components before assembly.",
+   "組裝前檢查所有零件。"
+  ],
+  "composed": [
+   "動詞",
+   "（be composed of）由……組成",
+   "作曲",
+   "The team is composed of five people.",
+   "團隊由五個人組成。"
+  ],
+  "concentrated": [
+   "形容詞",
+   "濃縮的",
+   "專注的",
+   "This juice is concentrated.",
+   "這是濃縮果汁。"
+  ],
+  "consists": [
+   "動詞",
+   "（consist of）由……組成",
+   "",
+   "The test consists of three parts.",
+   "測試分成三部分。"
+  ],
+  "consomme": [
+   "名詞",
+   "清湯（法式澄清高湯）",
+   "",
+   "The consomme was very clear.",
+   "那道清湯很清澈。"
+  ],
+  "constitutes": [
+   "動詞",
+   "構成（constitute 的第三人稱）",
+   "",
+   "This constitutes a serious defect.",
+   "這構成嚴重缺陷。"
+  ],
+  "consumption": [
+   "名詞",
+   "消耗量、食用",
+   "消費",
+   "Power consumption went down.",
+   "耗電量降低了。"
+  ],
+  "cooked": [
+   "動詞",
+   "煮（cook 的過去分詞）",
+   "",
+   "The rice is cooked.",
+   "飯煮好了。"
+  ],
+  "cooking": [
+   "名詞・動詞",
+   "做菜",
+   "",
+   "She loves cooking.",
+   "她很愛煮菜。"
+  ],
+  "cool": [
+   "動詞",
+   "（cool down）冷卻",
+   "涼的、酷的",
+   "Let the soup cool down.",
+   "讓湯涼一下。"
+  ],
+  "corners": [
+   "名詞",
+   "角落（複數）",
+   "",
+   "Clean the corners too.",
+   "角落也要清乾淨。"
+  ],
+  "correct": [
+   "形容詞",
+   "正確的",
+   "",
+   "Is this the correct size?",
+   "這尺寸對嗎？"
+  ],
+  "country": [
+   "名詞",
+   "國家",
+   "",
+   "Japan is a beautiful country.",
+   "日本是美麗的國家。"
+  ],
+  "cover": [
+   "動詞",
+   "蓋過、覆蓋",
+   "",
+   "Cover the pot with a lid.",
+   "用鍋蓋蓋住鍋子。"
+  ],
+  "covers": [
+   "動詞",
+   "覆蓋（cover 的第三人稱）",
+   "涵蓋",
+   "The warranty covers two years.",
+   "保固涵蓋兩年。"
+  ],
+  "creamy": [
+   "形容詞",
+   "濃郁滑順的",
+   "",
+   "This soup is creamy.",
+   "這湯很濃郁滑順。"
+  ],
+  "create": [
+   "動詞",
+   "做出、創造",
+   "",
+   "Let's create a new plan.",
+   "我們來擬新計畫。"
+  ],
+  "creating": [
+   "動詞",
+   "做出（create 的進行式）",
+   "",
+   "We are creating a new form.",
+   "我們正在做新表單。"
+  ],
+  "crispy": [
+   "形容詞",
+   "酥脆的",
+   "",
+   "I like crispy fries.",
+   "我喜歡酥脆的薯條。"
+  ],
+  "customize": [
+   "動詞",
+   "客製化",
+   "",
+   "You can customize your phone case.",
+   "你可以客製手機殼。"
+  ],
+  "cut": [
+   "動詞",
+   "切",
+   "",
+   "Cut the paper in half.",
+   "把紙對半剪。"
+  ],
+  "d": [
+   "縮寫",
+   "D（Big D，綽號）",
+   "字母 D",
+   "My grade is a D.",
+   "我的成績是 D。"
+  ],
+  "dashi": [
+   "名詞",
+   "日式高湯",
+   "",
+   "Miso soup starts with dashi.",
+   "味噌湯從高湯開始。"
+  ],
+  "date": [
+   "名詞",
+   "約會",
+   "日期",
+   "What's the date today?",
+   "今天幾號？"
+  ],
+  "dead": [
+   "形容詞",
+   "（你就）死定了",
+   "死的",
+   "My phone battery is dead.",
+   "我手機沒電了。"
+  ],
+  "definitely": [
+   "副詞",
+   "絕對、肯定",
+   "",
+   "I will definitely come.",
+   "我一定會來。"
+  ],
+  "degrees": [
+   "名詞",
+   "度（複數）",
+   "",
+   "It's 30 degrees today.",
+   "今天 30 度。"
+  ],
+  "depending": [
+   "動詞",
+   "（depending on）依……而定",
+   "",
+   "Prices vary depending on size.",
+   "價格依尺寸不同。"
+  ],
+  "describe": [
+   "動詞",
+   "形容、描述",
+   "",
+   "Can you describe the problem?",
+   "你能描述一下問題嗎？"
+  ],
+  "determines": [
+   "動詞",
+   "決定（determine 的第三人稱）",
+   "",
+   "Quality determines the price.",
+   "品質決定價格。"
+  ],
+  "didn't": [
+   "縮寫",
+   "沒有（did not）",
+   "",
+   "I didn't see the email.",
+   "我沒看到那封信。"
+  ],
+  "different": [
+   "形容詞",
+   "不同的",
+   "",
+   "We have different ideas.",
+   "我們想法不同。"
+  ],
+  "dissolve": [
+   "動詞",
+   "溶解",
+   "",
+   "Sugar dissolves in water.",
+   "糖會溶在水裡。"
+  ],
+  "distinct": [
+   "形容詞",
+   "獨特的、明顯不同的",
+   "",
+   "Each region has a distinct style.",
+   "每個地區都有獨特風格。"
+  ],
+  "doesn't": [
+   "縮寫",
+   "不（does not）",
+   "",
+   "It doesn't work.",
+   "它不能用。"
+  ],
+  "doing": [
+   "動詞",
+   "做（do 的進行式）",
+   "",
+   "What are you doing?",
+   "你在做什麼？"
+  ],
+  "doo": [
+   "感嘆詞",
+   "嘟（結尾哼唱聲、綽號）",
+   "",
+   "She sang doo doo doo.",
+   "她哼著嘟嘟嘟。"
+  ],
+  "dooy": [
+   "感嘆詞",
+   "嘟伊（結尾哼唱聲）",
+   "",
+   "He ended with a silly dooy.",
+   "他用好笑的「嘟伊」結尾。"
+  ],
+  "dough": [
+   "名詞",
+   "麵團",
+   "",
+   "Knead the dough for ten minutes.",
+   "揉麵團十分鐘。"
+  ],
+  "doughs": [
+   "名詞",
+   "麵團（複數）",
+   "",
+   "These doughs need to rest.",
+   "這些麵團需要鬆弛。"
+  ],
+  "down": [
+   "副詞",
+   "（reduce down／cool down）減少、降下",
+   "往下",
+   "Please sit down.",
+   "請坐下。"
+  ],
+  "doy": [
+   "感嘆詞",
+   "嘟伊（結尾哼唱聲）",
+   "",
+   "She said doy and laughed.",
+   "她說了聲「嘟伊」就笑了。"
+  ],
+  "dried": [
+   "形容詞",
+   "乾燥的、烘乾的",
+   "",
+   "I bought some dried fruit.",
+   "我買了一些果乾。"
+  ],
+  "drier": [
+   "形容詞",
+   "比較乾的（dry 的比較級）",
+   "",
+   "The air is drier in winter.",
+   "冬天空氣比較乾。"
+  ],
+  "dripping": [
+   "動詞",
+   "滴（drip 的進行式）",
+   "",
+   "The tap is dripping.",
+   "水龍頭在滴水。"
+  ],
+  "drop": [
+   "動詞",
+   "放下、丟進",
+   "掉落",
+   "Don't drop the box.",
+   "箱子別摔到。"
+  ],
+  "dry": [
+   "形容詞・動詞",
+   "乾的；變乾",
+   "乾燥",
+   "Keep the parts dry.",
+   "零件要保持乾燥。"
+  ],
+  "dubby": [
+   "人名",
+   "嘟比（綽號）",
+   "",
+   "They call her Dubby.",
+   "大家叫她嘟比。"
+  ],
+  "dumplings": [
+   "名詞",
+   "餃子（複數）",
+   "",
+   "We made dumplings together.",
+   "我們一起包餃子。"
+  ],
+  "eaten": [
+   "動詞",
+   "被吃（eat 的過去分詞）",
+   "",
+   "Have you eaten yet?",
+   "你吃過了嗎？"
+  ],
+  "egg": [
+   "名詞",
+   "蛋",
+   "",
+   "I'd like a fried egg.",
+   "我要一顆煎蛋。"
+  ],
+  "eggs": [
+   "名詞",
+   "蛋（複數）",
+   "",
+   "Buy a dozen eggs.",
+   "買一打蛋。"
+  ],
+  "element": [
+   "名詞",
+   "元素、要素",
+   "",
+   "Trust is a key element of teamwork.",
+   "信任是團隊合作的關鍵要素。"
+  ],
+  "else": [
+   "副詞",
+   "其他的",
+   "",
+   "Anything else?",
+   "還要別的嗎？"
+  ],
+  "emotional": [
+   "形容詞",
+   "感動的、情緒的",
+   "",
+   "The movie made me emotional.",
+   "那部電影讓我好感動。"
+  ],
+  "emulsifying": [
+   "動詞",
+   "乳化（emulsify 的進行式）",
+   "",
+   "The oil is emulsifying with the water.",
+   "油正在和水乳化。"
+  ],
+  "endless": [
+   "形容詞",
+   "無窮的、數不完的",
+   "",
+   "The choices are endless.",
+   "選擇多到數不完。"
+  ],
+  "enough": [
+   "形容詞・副詞",
+   "足夠的",
+   "",
+   "We have enough time.",
+   "我們時間夠。"
+  ],
+  "era": [
+   "名詞",
+   "時代",
+   "",
+   "It was the end of an era.",
+   "那是一個時代的結束。"
+  ],
+  "especially": [
+   "副詞",
+   "特別是",
+   "",
+   "I love fruit, especially mango.",
+   "我愛水果，特別是芒果。"
+  ],
+  "essential": [
+   "形容詞",
+   "不可少的、必要的",
+   "",
+   "Water is essential for life.",
+   "水是生命必需的。"
+  ],
+  "essentially": [
+   "副詞",
+   "基本上",
+   "",
+   "Essentially, it's the same product.",
+   "基本上是同一個產品。"
+  ],
+  "etc": [
+   "縮寫",
+   "等等（et cetera）",
+   "",
+   "Bring pens, paper, etc.",
+   "帶筆、紙等等。"
+  ],
+  "evaporate": [
+   "動詞",
+   "蒸發",
+   "",
+   "Water evaporates in the sun.",
+   "水在太陽下會蒸發。"
+  ],
+  "even": [
+   "副詞",
+   "甚至",
+   "偶數的",
+   "Even my boss was surprised.",
+   "連我老闆都嚇到了。"
+  ],
+  "ever": [
+   "副詞",
+   "（ever since）從那以後",
+   "曾經",
+   "Have you ever been to Japan?",
+   "你去過日本嗎？"
+  ],
+  "example": [
+   "名詞",
+   "（for example）例如",
+   "例子",
+   "Can you give an example?",
+   "可以舉個例子嗎？"
+  ],
+  "excited": [
+   "形容詞",
+   "興奮的",
+   "",
+   "I'm excited about the trip.",
+   "我對這趟旅行很興奮。"
+  ],
+  "exhausted": [
+   "形容詞",
+   "筋疲力盡的",
+   "",
+   "I'm exhausted after work.",
+   "下班後我累壞了。"
+  ],
+  "exist": [
+   "動詞",
+   "存在",
+   "",
+   "This problem still exists.",
+   "這個問題還在。"
+  ],
+  "exponentially": [
+   "副詞",
+   "成倍地、急劇地",
+   "",
+   "Orders grew exponentially.",
+   "訂單暴增。"
+  ],
+  "factor": [
+   "名詞",
+   "（某種）特質、因素",
+   "",
+   "Price is a big factor.",
+   "價格是很大的因素。"
+  ],
+  "fancy": [
+   "形容詞",
+   "高級的、花俏的",
+   "",
+   "We ate at a fancy restaurant.",
+   "我們在一家高級餐廳吃飯。"
+  ],
+  "fast": [
+   "副詞",
+   "（fast forward）快轉",
+   "快",
+   "He runs fast.",
+   "他跑得很快。"
+  ],
+  "fat": [
+   "名詞・形容詞",
+   "油脂；胖的",
+   "肥肉",
+   "This meat has too much fat.",
+   "這塊肉太多油。"
+  ],
+  "favorite": [
+   "形容詞",
+   "最喜歡的",
+   "",
+   "What's your favorite food?",
+   "你最愛吃什麼？"
+  ],
+  "feel": [
+   "動詞",
+   "覺得、感到",
+   "",
+   "I feel tired today.",
+   "我今天覺得累。"
+  ],
+  "feels": [
+   "動詞",
+   "摸起來、感覺（feel 的第三人稱）",
+   "",
+   "This fabric feels soft.",
+   "這布摸起來很軟。"
+  ],
+  "fermented": [
+   "形容詞",
+   "發酵的",
+   "",
+   "Kimchi is fermented food.",
+   "泡菜是發酵食物。"
+  ],
+  "few": [
+   "形容詞",
+   "（a few）幾個",
+   "",
+   "Wait a few minutes.",
+   "等幾分鐘。"
+  ],
+  "fine": [
+   "形容詞",
+   "沒問題的、還好",
+   "細的",
+   "I'm fine, thanks.",
+   "我很好，謝謝。"
+  ],
+  "finish": [
+   "動詞",
+   "完成、結束",
+   "",
+   "Finish the report by Friday.",
+   "週五前完成報告。"
+  ],
+  "fish": [
+   "名詞",
+   "魚",
+   "",
+   "I don't eat raw fish.",
+   "我不吃生魚。"
+  ],
+  "flamin": [
+   "形容詞",
+   "（Flamin' Hot）火辣的（零食口味名）",
+   "",
+   "I bought Flamin' Hot chips.",
+   "我買了火辣口味洋芋片。"
+  ],
+  "flavor": [
+   "名詞",
+   "味道、風味",
+   "",
+   "Which flavor do you want?",
+   "你要哪種口味？"
+  ],
+  "flavors": [
+   "名詞",
+   "味道（複數）",
+   "",
+   "This shop has ten flavors.",
+   "這家店有十種口味。"
+  ],
+  "floating": [
+   "動詞",
+   "漂浮（float 的進行式）",
+   "",
+   "Leaves are floating on the water.",
+   "葉子浮在水面上。"
+  ],
+  "fold": [
+   "動詞",
+   "對折、折疊",
+   "",
+   "Fold the paper in half.",
+   "把紙對折。"
+  ],
+  "foods": [
+   "名詞",
+   "食品（複數）",
+   "",
+   "Eat more healthy foods.",
+   "多吃健康食物。"
+  ],
+  "forward": [
+   "副詞",
+   "（fast forward）快轉",
+   "向前",
+   "Please move forward.",
+   "請往前走。"
+  ],
+  "founder": [
+   "名詞",
+   "創辦人",
+   "",
+   "He is the founder of the company.",
+   "他是公司創辦人。"
+  ],
+  "freezer": [
+   "名詞",
+   "冷凍庫",
+   "",
+   "Put the ice cream in the freezer.",
+   "把冰淇淋放冷凍庫。"
+  ],
+  "french": [
+   "形容詞",
+   "法式的、法國的",
+   "",
+   "I love French bread.",
+   "我愛法國麵包。"
+  ],
+  "fridge": [
+   "名詞",
+   "冰箱",
+   "",
+   "There's milk in the fridge.",
+   "冰箱裡有牛奶。"
+  ],
+  "frozen": [
+   "形容詞",
+   "冷凍的（freeze 的過去分詞）",
+   "",
+   "I bought frozen dumplings.",
+   "我買了冷凍水餃。"
+  ],
+  "fukuoka": [
+   "地名",
+   "福岡（日本九州的城市）",
+   "",
+   "Fukuoka is famous for ramen.",
+   "福岡以拉麵出名。"
+  ],
+  "fukuoka's": [
+   "地名",
+   "福岡的",
+   "",
+   "Fukuoka's food stalls are famous.",
+   "福岡的屋台很有名。"
+  ],
+  "g": [
+   "縮寫",
+   "公克（gram）",
+   "",
+   "Add 50 g of sugar.",
+   "加 50 公克糖。"
+  ],
+  "garlic": [
+   "名詞",
+   "大蒜",
+   "",
+   "Don't put too much garlic.",
+   "大蒜別放太多。"
+  ],
+  "garnish": [
+   "動詞",
+   "點綴、裝飾（菜）",
+   "",
+   "Garnish the soup with green onions.",
+   "湯上撒點蔥裝飾。"
+  ],
+  "gentlemen": [
+   "名詞",
+   "先生們（gentleman 的複數）",
+   "",
+   "Good evening, ladies and gentlemen.",
+   "各位先生女士晚安。"
+  ],
+  "gently": [
+   "副詞",
+   "輕輕地",
+   "",
+   "Close the door gently.",
+   "輕輕關門。"
+  ],
+  "get": [
+   "動詞",
+   "得到、做出",
+   "變得",
+   "Where can I get a ticket?",
+   "哪裡可以買票？"
+  ],
+  "gets": [
+   "動詞",
+   "變得（get 的第三人稱）",
+   "得到",
+   "It gets cold at night.",
+   "晚上會變冷。"
+  ],
+  "getting": [
+   "動詞",
+   "變得（get 的進行式）",
+   "得到",
+   "I'm getting hungry.",
+   "我開始餓了。"
+  ],
+  "ginza": [
+   "地名",
+   "銀座（東京地名）",
+   "",
+   "Ginza has many luxury shops.",
+   "銀座有很多名牌店。"
+  ],
+  "girls": [
+   "名詞",
+   "女孩（複數）",
+   "",
+   "The girls are playing outside.",
+   "女孩們在外面玩。"
+  ],
+  "gives": [
+   "動詞",
+   "給（give 的第三人稱）",
+   "",
+   "This lamp gives soft light.",
+   "這盞燈光線柔和。"
+  ],
+  "glasses": [
+   "名詞",
+   "（safety glasses）護目鏡",
+   "眼鏡",
+   "I need new glasses.",
+   "我需要新眼鏡。"
+  ],
+  "glutamic": [
+   "形容詞",
+   "（glutamic acid）麩胺酸的",
+   "",
+   "Glutamic acid gives food umami.",
+   "麩胺酸讓食物有鮮味。"
+  ],
+  "gluten": [
+   "名詞",
+   "麩質",
+   "",
+   "Some people can't eat gluten.",
+   "有些人不能吃麩質。"
+  ],
+  "goes": [
+   "動詞",
+   "（goes in）放進去（go 的第三人稱）",
+   "去",
+   "The salt goes in last.",
+   "鹽最後放。"
+  ],
+  "golden": [
+   "形容詞",
+   "金黃色的",
+   "",
+   "The fries are golden.",
+   "薯條炸得金黃。"
+  ],
+  "gooey": [
+   "形容詞",
+   "黏糊糊的、軟黏的",
+   "",
+   "The cheese is gooey.",
+   "起司黏糊糊的。"
+  ],
+  "gorgeous": [
+   "形容詞",
+   "超漂亮的",
+   "",
+   "The view is gorgeous.",
+   "風景超美。"
+  ],
+  "got": [
+   "動詞",
+   "變得（get 的過去式）",
+   "得到",
+   "It got dark early.",
+   "天很早就黑了。"
+  ],
+  "green": [
+   "形容詞",
+   "綠色的",
+   "",
+   "The light is green.",
+   "綠燈了。"
+  ],
+  "growing": [
+   "動詞",
+   "成長（grow 的進行式）",
+   "",
+   "Our company is growing fast.",
+   "我們公司成長很快。"
+  ],
+  "guanylic": [
+   "形容詞",
+   "（guanylic acid）鳥苷酸的",
+   "",
+   "Mushrooms have guanylic acid.",
+   "香菇含有鳥苷酸。"
+  ],
+  "guide": [
+   "名詞",
+   "嚮導、指引者",
+   "指南",
+   "Our guide speaks English.",
+   "我們的導遊會說英文。"
+  ],
+  "hachigo": [
+   "地名",
+   "八五（銀座八五，拉麵店名）",
+   "",
+   "Hachigo is a famous ramen shop.",
+   "八五是有名的拉麵店。"
+  ],
+  "hakata": [
+   "地名",
+   "博多（福岡的地區）",
+   "",
+   "Hakata ramen has thin noodles.",
+   "博多拉麵的麵很細。"
+  ],
+  "hand": [
+   "名詞",
+   "（by hand）手工",
+   "手",
+   "These are made by hand.",
+   "這些是手工做的。"
+  ],
+  "harbor": [
+   "名詞",
+   "港口",
+   "",
+   "The ship is in the harbor.",
+   "船在港口裡。"
+  ],
+  "hard": [
+   "形容詞",
+   "硬的",
+   "困難的",
+   "The bread is hard.",
+   "麵包很硬。"
+  ],
+  "having": [
+   "動詞",
+   "吃、擁有（have 的進行式）",
+   "",
+   "We're having lunch now.",
+   "我們正在吃午餐。"
+  ],
+  "he's": [
+   "縮寫",
+   "他是（he is）",
+   "",
+   "He's my coworker.",
+   "他是我同事。"
+  ],
+  "heat": [
+   "名詞・動詞",
+   "熱度；加熱",
+   "",
+   "Heat the oil first.",
+   "先熱油。"
+  ],
+  "heated": [
+   "動詞",
+   "被加熱（heat 的過去分詞）",
+   "",
+   "The room is heated.",
+   "房間有暖氣。"
+  ],
+  "heavy": [
+   "形容詞",
+   "重的",
+   "",
+   "This box is heavy.",
+   "這箱子很重。"
+  ],
+  "helpful": [
+   "形容詞",
+   "有幫助的",
+   "",
+   "Thanks, that's very helpful.",
+   "謝謝，這很有幫助。"
+  ],
+  "helps": [
+   "動詞",
+   "幫助（help 的第三人稱）",
+   "",
+   "Coffee helps me wake up.",
+   "咖啡幫我醒腦。"
+  ],
+  "history": [
+   "名詞",
+   "歷史",
+   "",
+   "I like history books.",
+   "我喜歡歷史書。"
+  ],
+  "home": [
+   "名詞",
+   "（at home）家裡",
+   "",
+   "I work from home on Fridays.",
+   "我週五在家上班。"
+  ],
+  "hot": [
+   "形容詞",
+   "熱的",
+   "辣的",
+   "The soup is hot.",
+   "湯很燙。"
+  ],
+  "huh": [
+   "感嘆詞",
+   "對吧？、嗯？",
+   "",
+   "Nice day, huh?",
+   "天氣不錯吧？"
+  ],
+  "hurricane": [
+   "名詞",
+   "颶風（這裡是開玩笑說果汁機）",
+   "",
+   "A hurricane hit the coast.",
+   "颶風侵襲海岸。"
+  ],
+  "hydrating": [
+   "動詞",
+   "吸水、補水（hydrate 的進行式）",
+   "",
+   "Drink water to stay hydrated.",
+   "多喝水保持水分。"
+  ],
+  "ice": [
+   "名詞",
+   "冰",
+   "",
+   "Put some ice in my drink.",
+   "飲料加點冰。"
+  ],
+  "immigrants": [
+   "名詞",
+   "移民（複數）",
+   "",
+   "Many immigrants live in this city.",
+   "很多移民住在這城市。"
+  ],
+  "impede": [
+   "動詞",
+   "妨礙、影響",
+   "",
+   "Bad weather may impede shipping.",
+   "壞天氣可能影響出貨。"
+  ],
+  "important": [
+   "形容詞",
+   "重要的",
+   "",
+   "This meeting is important.",
+   "這個會很重要。"
+  ],
+  "incorporated": [
+   "動詞",
+   "融入（incorporate 的過去分詞）",
+   "併入",
+   "Your ideas are incorporated into the plan.",
+   "你的想法已經納入計畫。"
+  ],
+  "increased": [
+   "動詞",
+   "增加（increase 的過去式）",
+   "",
+   "Sales increased last year.",
+   "去年業績增加。"
+  ],
+  "increasingly": [
+   "副詞",
+   "越來越",
+   "",
+   "It's increasingly hard to hire.",
+   "招人越來越難。"
+  ],
+  "inosinic": [
+   "形容詞",
+   "（inosinic acid）肌苷酸的",
+   "",
+   "Meat contains inosinic acid.",
+   "肉含有肌苷酸。"
+  ],
+  "inside": [
+   "副詞・介系詞",
+   "在裡面",
+   "",
+   "Let's talk inside.",
+   "我們進去講。"
+  ],
+  "inspired": [
+   "動詞",
+   "（inspired by）受……啟發",
+   "",
+   "The design is inspired by nature.",
+   "這設計靈感來自大自然。"
+  ],
+  "instant": [
+   "形容詞",
+   "即食的、速食的",
+   "立即的",
+   "I had instant noodles for lunch.",
+   "我午餐吃泡麵。"
+  ],
+  "instead": [
+   "副詞",
+   "（instead of）取代、改用",
+   "",
+   "Let's take the bus instead.",
+   "我們改搭公車吧。"
+  ],
+  "intermission": [
+   "名詞",
+   "中場休息",
+   "",
+   "There is a short intermission.",
+   "有短暫的中場休息。"
+  ],
+  "internal": [
+   "形容詞",
+   "內部的",
+   "",
+   "This is an internal document.",
+   "這是內部文件。"
+  ],
+  "invention": [
+   "名詞",
+   "發明",
+   "",
+   "The phone was a great invention.",
+   "電話是偉大的發明。"
+  ],
+  "ish": [
+   "形容詞",
+   "（ramen-ish）有點像……的",
+   "",
+   "Let's meet at five-ish.",
+   "我們五點左右見。"
+  ],
+  "isn't": [
+   "縮寫",
+   "不是（is not）",
+   "",
+   "It isn't ready yet.",
+   "還沒好。"
+  ],
+  "its": [
+   "代名詞",
+   "它的",
+   "",
+   "The company changed its logo.",
+   "公司換了商標。"
+  ],
+  "itself": [
+   "代名詞",
+   "它自己",
+   "",
+   "The machine turns itself off.",
+   "機器會自己關掉。"
+  ],
+  "japan": [
+   "地名",
+   "日本",
+   "",
+   "I want to visit Japan.",
+   "我想去日本。"
+  ],
+  "japan's": [
+   "地名",
+   "日本的",
+   "",
+   "Japan's trains are on time.",
+   "日本的火車很準時。"
+  ],
+  "japanese": [
+   "形容詞",
+   "日本的、日本人的",
+   "",
+   "I like Japanese food.",
+   "我喜歡日本料理。"
+  ],
+  "juicy": [
+   "形容詞",
+   "多汁的",
+   "",
+   "This steak is juicy.",
+   "這牛排很多汁。"
+  ],
+  "kansui": [
+   "名詞",
+   "鹼水（做拉麵用）",
+   "",
+   "Kansui makes noodles yellow.",
+   "鹼水讓麵變黃。"
+  ],
+  "katsuobushi": [
+   "名詞",
+   "柴魚（鰹魚乾）",
+   "",
+   "Sprinkle katsuobushi on the tofu.",
+   "在豆腐上撒柴魚片。"
+  ],
+  "keep": [
+   "動詞",
+   "留著、保持",
+   "",
+   "Keep the receipt.",
+   "收據留著。"
+  ],
+  "keeps": [
+   "動詞",
+   "保持（keep 的第三人稱）",
+   "",
+   "This bag keeps food warm.",
+   "這袋子能保溫。"
+  ],
+  "kelp": [
+   "名詞",
+   "昆布、海帶",
+   "",
+   "Kelp is used in soup.",
+   "昆布用來煮湯。"
+  ],
+  "kevin": [
+   "人名",
+   "Kevin（人名）",
+   "",
+   "Kevin is my new boss.",
+   "Kevin 是我的新主管。"
+  ],
+  "key": [
+   "形容詞",
+   "關鍵的、重要的",
+   "鑰匙",
+   "This is a key point.",
+   "這是重點。"
+  ],
+  "kiddos": [
+   "名詞",
+   "孩子們（口語暱稱）",
+   "",
+   "Okay kiddos, time for bed.",
+   "好了孩子們，該睡了。"
+  ],
+  "king": [
+   "名詞",
+   "國王",
+   "",
+   "He's the king of the team.",
+   "他是隊上的王牌。"
+  ],
+  "know": [
+   "動詞",
+   "知道",
+   "",
+   "I don't know his name.",
+   "我不知道他的名字。"
+  ],
+  "known": [
+   "動詞",
+   "（known as）被稱為",
+   "",
+   "He is known as a good leader.",
+   "他被認為是好主管。"
+  ],
+  "kombu": [
+   "名詞",
+   "昆布",
+   "",
+   "Soak the kombu in water.",
+   "把昆布泡水。"
+  ],
+  "koumiyu": [
+   "名詞",
+   "香味油（拉麵調味油）",
+   "",
+   "Add a spoon of koumiyu.",
+   "加一匙香味油。"
+  ],
+  "ladies": [
+   "名詞",
+   "女士們（lady 的複數）",
+   "",
+   "Ladies first.",
+   "女士優先。"
+  ],
+  "lamian": [
+   "名詞",
+   "拉麵（中文拉麵的音譯）",
+   "",
+   "Lamian is hand-pulled noodles.",
+   "拉麵是手拉的麵。"
+  ],
+  "later": [
+   "副詞",
+   "之後、晚點",
+   "",
+   "Talk to you later.",
+   "晚點聊。"
+  ],
+  "learn": [
+   "動詞",
+   "學",
+   "",
+   "I want to learn English.",
+   "我想學英文。"
+  ],
+  "leek": [
+   "名詞",
+   "蔥、韭蔥",
+   "",
+   "Slice the leek thinly.",
+   "把蔥切細。"
+  ],
+  "light": [
+   "形容詞",
+   "清淡的",
+   "光、輕的",
+   "I want something light for lunch.",
+   "午餐我想吃清淡一點。"
+  ],
+  "lighter": [
+   "形容詞",
+   "更淡的（light 的比較級）",
+   "更輕的",
+   "This box is lighter.",
+   "這個箱子比較輕。"
+  ],
+  "lightest": [
+   "形容詞",
+   "最清淡的（light 的最高級）",
+   "最輕的",
+   "This is the lightest laptop.",
+   "這是最輕的筆電。"
+  ],
+  "lightly": [
+   "副詞",
+   "輕微地、淡淡地",
+   "",
+   "Salt the fish lightly.",
+   "魚稍微撒點鹽。"
+  ],
+  "line": [
+   "名詞",
+   "（production line）產線",
+   "線、行",
+   "Please wait in line.",
+   "請排隊。"
+  ],
+  "liquids": [
+   "名詞",
+   "液體（複數）",
+   "",
+   "No liquids on the plane.",
+   "飛機上不能帶液體。"
+  ],
+  "list": [
+   "名詞",
+   "清單",
+   "",
+   "Here is the list of parts.",
+   "這是零件清單。"
+  ],
+  "loaf": [
+   "名詞",
+   "（loaf tin）吐司模",
+   "一條（麵包）",
+   "I bought a loaf of bread.",
+   "我買了一條吐司。"
+  ],
+  "looking": [
+   "動詞",
+   "看起來（look 的進行式）",
+   "",
+   "You're looking great.",
+   "你看起來很棒。"
+  ],
+  "looks": [
+   "動詞",
+   "看起來（look 的第三人稱）",
+   "",
+   "It looks good.",
+   "看起來不錯。"
+  ],
+  "lot": [
+   "名詞",
+   "（a lot）很多",
+   "",
+   "Thanks a lot.",
+   "非常感謝。"
+  ],
+  "love": [
+   "動詞",
+   "愛、超喜歡",
+   "",
+   "I love this song.",
+   "我超愛這首歌。"
+  ],
+  "lovers": [
+   "名詞",
+   "愛好者（複數）",
+   "戀人",
+   "This café is for coffee lovers.",
+   "這家店是給咖啡愛好者的。"
+  ],
+  "made": [
+   "動詞",
+   "做（make 的過去分詞）",
+   "",
+   "This bag is made in Taiwan.",
+   "這包包是台灣製的。"
+  ],
+  "make": [
+   "動詞",
+   "做、製作",
+   "",
+   "Let's make dinner.",
+   "我們來做晚餐。"
+  ],
+  "makes": [
+   "動詞",
+   "做（make 的第三人稱）",
+   "",
+   "She makes great coffee.",
+   "她泡的咖啡很好喝。"
+  ],
+  "making": [
+   "動詞",
+   "做（make 的進行式）",
+   "",
+   "I'm making a list.",
+   "我在列清單。"
+  ],
+  "marinated": [
+   "形容詞",
+   "醃過的",
+   "",
+   "I like marinated chicken.",
+   "我喜歡醃過的雞肉。"
+  ],
+  "match": [
+   "動詞",
+   "搭配、配合",
+   "",
+   "The shoes match your dress.",
+   "鞋子跟你的洋裝很配。"
+  ],
+  "meal": [
+   "名詞",
+   "一餐",
+   "",
+   "Have a good meal.",
+   "用餐愉快。"
+  ],
+  "means": [
+   "動詞",
+   "意思是（mean 的第三人稱）",
+   "",
+   "What does this word mean?",
+   "這個字是什麼意思？"
+  ],
+  "meat": [
+   "名詞",
+   "肉",
+   "",
+   "I don't eat much meat.",
+   "我不太吃肉。"
+  ],
+  "meiji": [
+   "名詞",
+   "明治（日本年號）",
+   "",
+   "The Meiji era began in 1868.",
+   "明治時代從 1868 年開始。"
+  ],
+  "melts": [
+   "動詞",
+   "融化（melt 的第三人稱）",
+   "",
+   "Ice melts fast in summer.",
+   "夏天冰融得很快。"
+  ],
+  "menma": [
+   "名詞",
+   "筍乾（拉麵配料）",
+   "",
+   "I want extra menma.",
+   "我要多加筍乾。"
+  ],
+  "method": [
+   "名詞",
+   "方法",
+   "",
+   "This method saves time.",
+   "這個方法省時間。"
+  ],
+  "michelin": [
+   "名詞",
+   "米其林（餐廳評鑑）",
+   "",
+   "This place has a Michelin star.",
+   "這家店有米其林一星。"
+  ],
+  "milder": [
+   "形容詞",
+   "比較溫和的（mild 的比較級）",
+   "",
+   "I prefer a milder curry.",
+   "我喜歡比較不辣的咖哩。"
+  ],
+  "milestone": [
+   "名詞",
+   "里程碑",
+   "",
+   "The project reached a big milestone.",
+   "專案達到一個重要里程碑。"
+  ],
+  "minutes": [
+   "名詞",
+   "分鐘（複數）",
+   "",
+   "Wait five minutes.",
+   "等五分鐘。"
+  ],
+  "miso": [
+   "名詞",
+   "味噌",
+   "",
+   "I had miso soup.",
+   "我喝了味噌湯。"
+  ],
+  "mix": [
+   "名詞・動詞",
+   "混合物；混合",
+   "",
+   "Mix the flour and water.",
+   "把麵粉和水混合。"
+  ],
+  "mixing": [
+   "動詞",
+   "攪拌、混合（mix 的進行式）",
+   "",
+   "She is mixing the paint.",
+   "她在調油漆。"
+  ],
+  "moisture": [
+   "名詞",
+   "水分、濕氣",
+   "",
+   "Keep the boards away from moisture.",
+   "電路板要遠離濕氣。"
+  ],
+  "moment": [
+   "名詞",
+   "時刻（moment of truth 真相大白的時刻）",
+   "",
+   "Wait a moment, please.",
+   "請稍等一下。"
+  ],
+  "momofuku": [
+   "人名",
+   "百福（安藤百福）",
+   "",
+   "Momofuku Ando was born in Taiwan.",
+   "安藤百福出生於台灣。"
+  ],
+  "most": [
+   "形容詞・副詞",
+   "大部分、最",
+   "",
+   "Most people agree.",
+   "大部分人同意。"
+  ],
+  "mouth": [
+   "名詞",
+   "嘴巴",
+   "",
+   "Open your mouth.",
+   "嘴巴張開。"
+  ],
+  "msg": [
+   "縮寫",
+   "味精",
+   "",
+   "This soup has no MSG.",
+   "這湯沒加味精。"
+  ],
+  "mushroom": [
+   "名詞",
+   "菇",
+   "",
+   "I'd like a mushroom pizza.",
+   "我要蘑菇披薩。"
+  ],
+  "mushrooms": [
+   "名詞",
+   "菇類（複數）",
+   "",
+   "Wash the mushrooms first.",
+   "先洗香菇。"
+  ],
+  "name": [
+   "名詞",
+   "名字",
+   "",
+   "What's your name?",
+   "你叫什麼名字？"
+  ],
+  "nations": [
+   "名詞",
+   "國家（複數）",
+   "",
+   "Many nations joined the event.",
+   "很多國家參加這個活動。"
+  ],
+  "natural": [
+   "形容詞",
+   "天然的",
+   "自然的、正常的",
+   "It's natural to be nervous.",
+   "緊張很正常。"
+  ],
+  "needs": [
+   "動詞",
+   "需要（need 的第三人稱）",
+   "",
+   "The car needs gas.",
+   "車子要加油了。"
+  ],
+  "neighboring": [
+   "形容詞",
+   "鄰近的",
+   "",
+   "We visited a neighboring town.",
+   "我們去了鄰鎮。"
+  ],
+  "nice": [
+   "形容詞",
+   "很好的、很棒的",
+   "",
+   "Nice to meet you.",
+   "很高興認識你。"
+  ],
+  "nissin": [
+   "名詞",
+   "日清（食品公司名）",
+   "",
+   "Nissin makes cup noodles.",
+   "日清做杯麵。"
+  ],
+  "noodle": [
+   "名詞",
+   "麵條",
+   "",
+   "This noodle shop is busy.",
+   "這家麵店很忙。"
+  ],
+  "noodles": [
+   "名詞",
+   "麵（複數）",
+   "",
+   "I want beef noodles.",
+   "我要牛肉麵。"
+  ],
+  "off": [
+   "副詞",
+   "（cut off）切掉；（top off）補滿",
+   "關掉、離開",
+   "Turn off the light.",
+   "關燈。"
+  ],
+  "offering": [
+   "動詞",
+   "提供（offer 的進行式）",
+   "",
+   "The store is offering a discount.",
+   "這家店在打折。"
+  ],
+  "oil": [
+   "名詞",
+   "油",
+   "",
+   "Use less oil.",
+   "少用點油。"
+  ],
+  "okay": [
+   "形容詞",
+   "沒關係、還好",
+   "",
+   "Is it okay to sit here?",
+   "可以坐這裡嗎？"
+  ],
+  "onion": [
+   "名詞",
+   "洋蔥、蔥（green onion）",
+   "",
+   "Cut the onion into small pieces.",
+   "把洋蔥切小塊。"
+  ],
+  "onions": [
+   "名詞",
+   "蔥、洋蔥（複數）",
+   "",
+   "I don't like green onions.",
+   "我不喜歡蔥。"
+  ],
+  "ooey": [
+   "形容詞",
+   "（ooey gooey）軟綿黏糊的",
+   "",
+   "The cookies are ooey and gooey.",
+   "餅乾軟軟黏黏的。"
+  ],
+  "opening": [
+   "動詞",
+   "開放（open 的進行式）",
+   "",
+   "The shop is opening soon.",
+   "那家店快開了。"
+  ],
+  "outdoor": [
+   "形容詞",
+   "戶外的",
+   "",
+   "We had an outdoor party.",
+   "我們辦了戶外派對。"
+  ],
+  "oven": [
+   "名詞",
+   "烤箱",
+   "",
+   "Put the bread in the oven.",
+   "把麵包放進烤箱。"
+  ],
+  "overcooked": [
+   "形容詞",
+   "煮過頭的",
+   "",
+   "The pasta is overcooked.",
+   "義大利麵煮過頭了。"
+  ],
+  "overnight": [
+   "副詞",
+   "一整晚、過夜",
+   "",
+   "Leave it in the fridge overnight.",
+   "放冰箱一個晚上。"
+  ],
+  "overwhelmed": [
+   "形容詞",
+   "不知所措的、眼花撩亂的",
+   "",
+   "I feel overwhelmed by work.",
+   "工作多到我喘不過氣。"
+  ],
+  "own": [
+   "形容詞",
+   "自己的",
+   "",
+   "I have my own car.",
+   "我有自己的車。"
+  ],
+  "parmesan": [
+   "名詞",
+   "帕瑪森起司",
+   "",
+   "Add some parmesan to the pasta.",
+   "義大利麵加點帕瑪森起司。"
+  ],
+  "part": [
+   "名詞",
+   "部分",
+   "零件",
+   "This is the best part.",
+   "這是最棒的部分。"
+  ],
+  "parts": [
+   "名詞",
+   "部分（複數）",
+   "零件",
+   "The test has three parts.",
+   "測試有三個部分。"
+  ],
+  "passing": [
+   "動詞",
+   "通過（pass 的進行式）",
+   "",
+   "Passing the exam made me happy.",
+   "通過考試讓我很開心。"
+  ],
+  "pasta": [
+   "名詞",
+   "義大利麵",
+   "",
+   "I'll cook pasta tonight.",
+   "我今晚煮義大利麵。"
+  ],
+  "paste": [
+   "名詞",
+   "醬、糊",
+   "膏",
+   "Mix it into a paste.",
+   "把它攪成糊狀。"
+  ],
+  "perfectly": [
+   "副詞",
+   "完美地、剛剛好",
+   "",
+   "It fits perfectly.",
+   "大小剛剛好。"
+  ],
+  "personal": [
+   "形容詞",
+   "個人的",
+   "",
+   "This is my personal opinion.",
+   "這是我個人的意見。"
+  ],
+  "pick": [
+   "動詞",
+   "選；（pick up）拿起",
+   "",
+   "Pick a number.",
+   "選一個號碼。"
+  ],
+  "pickled": [
+   "形容詞",
+   "醃漬的",
+   "",
+   "I like pickled cucumbers.",
+   "我喜歡醃小黃瓜。"
+  ],
+  "piece": [
+   "名詞",
+   "一塊、一片",
+   "",
+   "Can I have a piece of cake?",
+   "可以給我一塊蛋糕嗎？"
+  ],
+  "pink": [
+   "形容詞",
+   "粉紅色的",
+   "",
+   "She has a pink bag.",
+   "她有一個粉紅色包包。"
+  ],
+  "piping": [
+   "副詞",
+   "（piping hot）滾燙地",
+   "",
+   "The soup is piping hot.",
+   "湯滾燙的。"
+  ],
+  "pizza": [
+   "名詞",
+   "披薩",
+   "",
+   "Let's order pizza.",
+   "我們叫披薩吧。"
+  ],
+  "plain": [
+   "形容詞",
+   "簡單的、樸素的",
+   "",
+   "I like plain white shirts.",
+   "我喜歡素白襯衫。"
+  ],
+  "point": [
+   "名詞",
+   "（at this point）這時候",
+   "重點",
+   "Good point!",
+   "說得好！"
+  ],
+  "popularity": [
+   "名詞",
+   "受歡迎程度",
+   "",
+   "The app's popularity is growing.",
+   "這個 App 越來越受歡迎。"
+  ],
+  "pork": [
+   "名詞",
+   "豬肉",
+   "",
+   "I had pork chops for lunch.",
+   "我午餐吃豬排。"
+  ],
+  "portions": [
+   "名詞",
+   "份量（複數）",
+   "",
+   "The portions here are big.",
+   "這裡份量很大。"
+  ],
+  "ports": [
+   "名詞",
+   "港口（複數）",
+   "連接埠",
+   "The ships stopped at three ports.",
+   "船停靠了三個港口。"
+  ],
+  "postwar": [
+   "形容詞",
+   "戰後的",
+   "",
+   "My grandpa grew up in postwar Taiwan.",
+   "我阿公在戰後的台灣長大。"
+  ],
+  "potassium": [
+   "名詞",
+   "鉀",
+   "",
+   "Bananas have a lot of potassium.",
+   "香蕉富含鉀。"
+  ],
+  "powder": [
+   "名詞",
+   "粉末",
+   "",
+   "Add the powder to water.",
+   "把粉加進水裡。"
+  ],
+  "powerpuff": [
+   "名詞",
+   "（Powerpuff Girls）飛天小女警",
+   "",
+   "I watched The Powerpuff Girls as a kid.",
+   "我小時候看飛天小女警。"
+  ],
+  "pretty": [
+   "形容詞",
+   "漂亮的",
+   "（副詞）相當",
+   "What a pretty dress.",
+   "好漂亮的洋裝。"
+  ],
+  "prevent": [
+   "動詞",
+   "防止",
+   "",
+   "Wear gloves to prevent damage.",
+   "戴手套防止損壞。"
+  ],
+  "probably": [
+   "副詞",
+   "大概、可能",
+   "",
+   "He'll probably be late.",
+   "他大概會遲到。"
+  ],
+  "process": [
+   "名詞",
+   "過程、流程",
+   "",
+   "Trust the process.",
+   "相信過程。"
+  ],
+  "production": [
+   "名詞",
+   "（production line）生產",
+   "",
+   "Production starts at eight.",
+   "八點開始生產。"
+  ],
+  "protein": [
+   "名詞",
+   "蛋白質",
+   "",
+   "Eggs have lots of protein.",
+   "蛋有很多蛋白質。"
+  ],
+  "punching": [
+   "動詞",
+   "（punching through）衝出來、很突出",
+   "打",
+   "The flavor is punching through.",
+   "味道很突出。"
+  ],
+  "purpose": [
+   "名詞",
+   "用途、目的",
+   "",
+   "What's the purpose of this meeting?",
+   "這個會的目的是什麼？"
+  ],
+  "put": [
+   "動詞",
+   "放",
+   "",
+   "Put it on the table.",
+   "放桌上。"
+  ],
+  "qa": [
+   "縮寫",
+   "品保（Quality Assurance）",
+   "",
+   "I work in QA.",
+   "我在品保部門工作。"
+  ],
+  "queen": [
+   "名詞",
+   "皇后、女王",
+   "",
+   "She's the queen of the kitchen.",
+   "她是廚房女王。"
+  ],
+  "ramen": [
+   "名詞",
+   "拉麵",
+   "",
+   "Let's get ramen tonight.",
+   "今晚吃拉麵吧。"
+  ],
+  "ramen's": [
+   "名詞",
+   "拉麵的",
+   "",
+   "Ramen's history is long.",
+   "拉麵的歷史很長。"
+  ],
+  "ratio": [
+   "名詞",
+   "比例",
+   "",
+   "The ratio of water to rice is 1 to 1.",
+   "水和米的比例是一比一。"
+  ],
+  "react": [
+   "動詞",
+   "反應、有這種表現",
+   "",
+   "How did he react?",
+   "他什麼反應？"
+  ],
+  "ready": [
+   "形容詞",
+   "準備好的",
+   "",
+   "Dinner is ready.",
+   "晚餐好了。"
+  ],
+  "reason": [
+   "名詞",
+   "原因",
+   "",
+   "What's the reason for the delay?",
+   "延遲的原因是什麼？"
+  ],
+  "recipe": [
+   "名詞",
+   "食譜",
+   "",
+   "Can I have the recipe?",
+   "可以給我食譜嗎？"
+  ],
+  "records": [
+   "名詞",
+   "紀錄（複數）",
+   "",
+   "Keep all test records.",
+   "所有測試紀錄都要保存。"
+  ],
+  "recreate": [
+   "動詞",
+   "重現",
+   "",
+   "We tried to recreate the problem.",
+   "我們試著重現問題。"
+  ],
+  "reduce": [
+   "動詞",
+   "收汁、濃縮",
+   "減少",
+   "We need to reduce costs.",
+   "我們要降低成本。"
+  ],
+  "reduced": [
+   "動詞",
+   "收汁、變少（reduce 的過去分詞）",
+   "",
+   "Prices are reduced this week.",
+   "本週降價。"
+  ],
+  "regions": [
+   "名詞",
+   "地區（複數）",
+   "",
+   "Different regions have different food.",
+   "不同地區有不同食物。"
+  ],
+  "reheat": [
+   "名詞・動詞",
+   "重新加熱",
+   "",
+   "Reheat the soup before serving.",
+   "上桌前把湯熱一下。"
+  ],
+  "release": [
+   "動詞",
+   "剝開、釋放出",
+   "發布",
+   "We will release the new version soon.",
+   "我們很快會發布新版。"
+  ],
+  "relish": [
+   "名詞",
+   "（剩下的）配料、碎料",
+   "醬菜、享受",
+   "I like relish on my hot dog.",
+   "我熱狗要加醬菜。"
+  ],
+  "render": [
+   "動詞",
+   "（render out）把油逼出來",
+   "使成為",
+   "Render the fat from the bacon.",
+   "把培根的油逼出來。"
+  ],
+  "rendering": [
+   "動詞",
+   "逼油（render 的進行式）",
+   "",
+   "The pork fat is rendering.",
+   "豬油正在被逼出來。"
+  ],
+  "resorts": [
+   "名詞",
+   "度假村（複數）",
+   "",
+   "There are many ski resorts here.",
+   "這裡有很多滑雪度假村。"
+  ],
+  "rest": [
+   "動詞",
+   "靜置、鬆弛",
+   "休息",
+   "Let the meat rest for five minutes.",
+   "讓肉靜置五分鐘。"
+  ],
+  "retain": [
+   "動詞",
+   "保留、留住",
+   "",
+   "Retain the receipt for returns.",
+   "收據留著方便退貨。"
+  ],
+  "rice": [
+   "名詞",
+   "米、飯",
+   "",
+   "I'll have rice with chicken.",
+   "我要雞肉飯。"
+  ],
+  "rich": [
+   "形容詞",
+   "濃郁的、豐富的",
+   "有錢的",
+   "This cake is very rich.",
+   "這蛋糕很濃郁。"
+  ],
+  "richer": [
+   "形容詞",
+   "更濃郁的（rich 的比較級）",
+   "更有錢的",
+   "This coffee tastes richer.",
+   "這咖啡味道更濃。"
+  ],
+  "rock": [
+   "動詞",
+   "搖、駕馭（俚語：搞定）",
+   "岩石",
+   "You rock!",
+   "你太強了！"
+  ],
+  "roll": [
+   "動詞",
+   "（ready to roll）可以開始了",
+   "滾動",
+   "Let's roll!",
+   "我們出發吧！"
+  ],
+  "run": [
+   "動詞",
+   "（run out）用完、燒乾",
+   "跑",
+   "We ran out of paper.",
+   "紙用完了。"
+  ],
+  "runny": [
+   "形容詞",
+   "太稀的、流動的",
+   "",
+   "I like runny eggs.",
+   "我喜歡半熟流心的蛋。"
+  ],
+  "safety": [
+   "名詞",
+   "安全",
+   "",
+   "Safety comes first.",
+   "安全第一。"
+  ],
+  "salt": [
+   "名詞",
+   "鹽",
+   "",
+   "Pass me the salt, please.",
+   "請把鹽遞給我。"
+  ],
+  "salted": [
+   "形容詞",
+   "加了鹽的",
+   "",
+   "I prefer salted butter.",
+   "我比較喜歡有鹽奶油。"
+  ],
+  "salty": [
+   "形容詞",
+   "鹹的",
+   "",
+   "The soup is too salty.",
+   "湯太鹹。"
+  ],
+  "sapporo": [
+   "地名",
+   "札幌（日本北海道的城市）",
+   "",
+   "Sapporo is cold in winter.",
+   "札幌冬天很冷。"
+  ],
+  "sapporo's": [
+   "地名",
+   "札幌的",
+   "",
+   "Sapporo's snow festival is famous.",
+   "札幌雪祭很有名。"
+  ],
+  "satisfying": [
+   "形容詞",
+   "讓人滿足的",
+   "",
+   "That was a satisfying meal.",
+   "那一餐吃得很滿足。"
+  ],
+  "sauce": [
+   "名詞",
+   "醬汁",
+   "",
+   "This sauce is spicy.",
+   "這醬很辣。"
+  ],
+  "sauces": [
+   "名詞",
+   "醬汁（複數）",
+   "",
+   "We have three sauces.",
+   "我們有三種醬。"
+  ],
+  "savory": [
+   "形容詞",
+   "鹹香的、可口的",
+   "",
+   "I prefer savory snacks.",
+   "我比較喜歡鹹的零食。"
+  ],
+  "scallops": [
+   "名詞",
+   "干貝、扇貝（複數）",
+   "",
+   "The scallops are fresh.",
+   "干貝很新鮮。"
+  ],
+  "school": [
+   "名詞",
+   "學校",
+   "",
+   "My son goes to school by bus.",
+   "我兒子搭公車上學。"
+  ],
+  "seafood": [
+   "名詞",
+   "海鮮",
+   "",
+   "I love seafood.",
+   "我愛海鮮。"
+  ],
+  "season": [
+   "名詞・動詞",
+   "季節；調味",
+   "",
+   "Season the soup with salt.",
+   "用鹽幫湯調味。"
+  ],
+  "seasoning": [
+   "名詞",
+   "調味（料）",
+   "",
+   "Add more seasoning.",
+   "多加點調味料。"
+  ],
+  "sell": [
+   "動詞",
+   "賣",
+   "",
+   "We sell parts online.",
+   "我們在網路上賣零件。"
+  ],
+  "separate": [
+   "動詞",
+   "分開",
+   "（形容詞）分開的",
+   "Separate the good parts from the bad.",
+   "把良品和不良品分開。"
+  ],
+  "serve": [
+   "動詞",
+   "上菜",
+   "服務",
+   "Serve the soup hot.",
+   "湯要趁熱上。"
+  ],
+  "she's": [
+   "縮寫",
+   "她是（she is）",
+   "",
+   "She's my manager.",
+   "她是我的主管。"
+  ],
+  "shiitake": [
+   "名詞",
+   "香菇",
+   "",
+   "Shiitake mushrooms smell great.",
+   "香菇很香。"
+  ],
+  "shio": [
+   "名詞",
+   "鹽味（日文，拉麵口味）",
+   "",
+   "I ordered shio ramen.",
+   "我點了鹽味拉麵。"
+  ],
+  "shiraga": [
+   "名詞",
+   "白髮蔥（日文，切細絲的蔥白）",
+   "",
+   "Top the ramen with shiraga.",
+   "拉麵上放白髮蔥絲。"
+  ],
+  "shoots": [
+   "名詞",
+   "（bamboo shoots）竹筍",
+   "嫩芽",
+   "Bamboo shoots are crunchy.",
+   "竹筍很脆。"
+  ],
+  "shops": [
+   "名詞",
+   "店（複數）",
+   "",
+   "There are many shops here.",
+   "這裡有很多店。"
+  ],
+  "show": [
+   "動詞",
+   "示範、給……看",
+   "",
+   "Let me show you how.",
+   "我示範給你看。"
+  ],
+  "shoyu": [
+   "名詞",
+   "醬油（日文）",
+   "",
+   "Shoyu ramen is from Tokyo.",
+   "醬油拉麵來自東京。"
+  ],
+  "side": [
+   "名詞",
+   "一面、一邊",
+   "",
+   "Which side is up?",
+   "哪一面朝上？"
+  ],
+  "simmered": [
+   "形容詞",
+   "燉煮的、小火慢煮的",
+   "",
+   "I love simmered pork.",
+   "我愛燉豬肉。"
+  ],
+  "simple": [
+   "形容詞",
+   "簡單的",
+   "",
+   "The steps are simple.",
+   "步驟很簡單。"
+  ],
+  "since": [
+   "介系詞・連接詞",
+   "（ever since）從……以後",
+   "因為",
+   "I've lived here since 2020.",
+   "我從 2020 年住在這裡。"
+  ],
+  "sit": [
+   "動詞",
+   "放著、靜置",
+   "坐",
+   "Let the tea sit for three minutes.",
+   "讓茶泡三分鐘。"
+  ],
+  "size": [
+   "名詞",
+   "大小、尺寸",
+   "",
+   "What size do you wear?",
+   "你穿幾號？"
+  ],
+  "ski": [
+   "名詞",
+   "滑雪",
+   "",
+   "We went on a ski trip.",
+   "我們去滑雪旅行。"
+  ],
+  "skin": [
+   "名詞",
+   "皮",
+   "",
+   "Chicken skin is crispy.",
+   "雞皮很脆。"
+  ],
+  "sleep": [
+   "動詞",
+   "睡覺",
+   "",
+   "I need more sleep.",
+   "我需要多睡一點。"
+  ],
+  "slice": [
+   "動詞",
+   "切片",
+   "",
+   "Slice the bread.",
+   "把麵包切片。"
+  ],
+  "sliced": [
+   "形容詞",
+   "切片的",
+   "",
+   "I bought sliced cheese.",
+   "我買了起司片。"
+  ],
+  "slightly": [
+   "副詞",
+   "稍微",
+   "",
+   "It's slightly too big.",
+   "有點太大。"
+  ],
+  "slippability": [
+   "名詞",
+   "滑溜感（口語自創字）",
+   "",
+   "These noodles have great slippability.",
+   "這麵條很滑溜。"
+  ],
+  "slippery": [
+   "形容詞",
+   "滑溜的",
+   "",
+   "The floor is slippery.",
+   "地板很滑。"
+  ],
+  "slowly": [
+   "副詞",
+   "慢慢地",
+   "",
+   "Please speak slowly.",
+   "請說慢一點。"
+  ],
+  "so": [
+   "副詞・連接詞",
+   "好、非常；所以",
+   "",
+   "I'm so tired.",
+   "我好累。"
+  ],
+  "soaked": [
+   "形容詞",
+   "浸泡過的",
+   "",
+   "The shirt is soaked.",
+   "襯衫濕透了。"
+  ],
+  "soaking": [
+   "名詞・動詞",
+   "浸泡",
+   "",
+   "Soaking the beans makes them soft.",
+   "豆子泡過會變軟。"
+  ],
+  "sodium": [
+   "名詞",
+   "鈉",
+   "",
+   "This soup is high in sodium.",
+   "這湯鈉含量很高。"
+  ],
+  "soft": [
+   "形容詞",
+   "軟的",
+   "",
+   "This pillow is soft.",
+   "這枕頭很軟。"
+  ],
+  "sold": [
+   "動詞",
+   "賣（sell 的過去式）",
+   "",
+   "We sold all the tickets.",
+   "票都賣完了。"
+  ],
+  "solids": [
+   "名詞",
+   "固體（複數）",
+   "",
+   "Remove the solids from the soup.",
+   "把湯裡的料撈掉。"
+  ],
+  "solution": [
+   "名詞",
+   "溶液",
+   "解決辦法",
+   "We found a solution.",
+   "我們找到解決辦法了。"
+  ],
+  "something": [
+   "代名詞",
+   "某個東西",
+   "",
+   "I need something to drink.",
+   "我想喝點東西。"
+  ],
+  "soul": [
+   "名詞",
+   "（soul food）靈魂、心靈",
+   "",
+   "This song touches my soul.",
+   "這首歌打動我的心。"
+  ],
+  "soup": [
+   "名詞",
+   "湯",
+   "",
+   "The soup is hot.",
+   "湯很燙。"
+  ],
+  "sous": [
+   "形容詞",
+   "（sous vide）舒肥（法文，真空低溫烹調）",
+   "",
+   "I cooked the steak sous vide.",
+   "我用舒肥煮牛排。"
+  ],
+  "soy": [
+   "名詞",
+   "（soy sauce）醬油；黃豆",
+   "",
+   "Add a little soy sauce.",
+   "加一點醬油。"
+  ],
+  "special": [
+   "形容詞",
+   "特別的",
+   "",
+   "Today is a special day.",
+   "今天是特別的日子。"
+  ],
+  "spicy": [
+   "形容詞",
+   "辣的",
+   "",
+   "I can't eat spicy food.",
+   "我不能吃辣。"
+  ],
+  "springy": [
+   "形容詞",
+   "有彈性的",
+   "",
+   "The noodles are springy.",
+   "麵條很有彈性。"
+  ],
+  "stalls": [
+   "名詞",
+   "攤子（複數）",
+   "",
+   "We ate at the night market stalls.",
+   "我們在夜市攤子吃東西。"
+  ],
+  "star": [
+   "名詞",
+   "（Michelin star）星級",
+   "星星",
+   "The hotel has five stars.",
+   "這飯店五星級。"
+  ],
+  "starred": [
+   "形容詞",
+   "得到星級的",
+   "",
+   "It's a Michelin-starred restaurant.",
+   "那是米其林星級餐廳。"
+  ],
+  "start": [
+   "動詞",
+   "開始",
+   "",
+   "Let's start the meeting.",
+   "我們開會吧。"
+  ],
+  "started": [
+   "動詞",
+   "開始（start 的過去式）",
+   "",
+   "It started to rain.",
+   "開始下雨了。"
+  ],
+  "starts": [
+   "動詞",
+   "開始（start 的第三人稱）",
+   "",
+   "The class starts at nine.",
+   "課九點開始。"
+  ],
+  "stations": [
+   "名詞",
+   "車站（複數）",
+   "",
+   "There are two stations near here.",
+   "附近有兩個車站。"
+  ],
+  "step": [
+   "名詞・動詞",
+   "步驟；踩",
+   "",
+   "Follow each step carefully.",
+   "每個步驟要仔細照做。"
+  ],
+  "steps": [
+   "名詞",
+   "步驟（複數）",
+   "",
+   "There are five steps.",
+   "共有五個步驟。"
+  ],
+  "sticky": [
+   "形容詞",
+   "黏的",
+   "",
+   "My hands are sticky.",
+   "我的手黏黏的。"
+  ],
+  "stock": [
+   "名詞",
+   "高湯",
+   "庫存",
+   "We are out of stock.",
+   "我們沒庫存了。"
+  ],
+  "strengthen": [
+   "動詞",
+   "強化",
+   "",
+   "We need to strengthen our checks.",
+   "我們要加強檢查。"
+  ],
+  "structure": [
+   "名詞",
+   "結構",
+   "",
+   "The structure is strong.",
+   "結構很堅固。"
+  ],
+  "style": [
+   "名詞",
+   "風格",
+   "",
+   "I like your style.",
+   "我喜歡你的風格。"
+  ],
+  "submerged": [
+   "形容詞",
+   "浸在水裡的",
+   "",
+   "The car was submerged in the flood.",
+   "車子被淹在水裡。"
+  ],
+  "super": [
+   "副詞",
+   "超級",
+   "",
+   "It's super hot today.",
+   "今天超熱。"
+  ],
+  "support": [
+   "名詞",
+   "支持",
+   "支援",
+   "Thanks for your support.",
+   "謝謝你的支持。"
+  ],
+  "surface": [
+   "名詞",
+   "表面",
+   "",
+   "Clean the surface first.",
+   "先清表面。"
+  ],
+  "tablespoons": [
+   "名詞",
+   "大匙（複數）",
+   "",
+   "Add two tablespoons of sugar.",
+   "加兩大匙糖。"
+  ],
+  "tail": [
+   "名詞",
+   "尾巴",
+   "",
+   "The dog wagged its tail.",
+   "狗搖尾巴。"
+  ],
+  "taiwanese": [
+   "形容詞",
+   "台灣的、台裔的",
+   "",
+   "I love Taiwanese food.",
+   "我愛台灣菜。"
+  ],
+  "take": [
+   "名詞",
+   "詮釋、看法",
+   "拿",
+   "What's your take on this?",
+   "你對這件事怎麼看？"
+  ],
+  "taking": [
+   "動詞",
+   "採取（take 的進行式）",
+   "拿",
+   "She is taking a break.",
+   "她在休息。"
+  ],
+  "talking": [
+   "動詞",
+   "說話（talk 的進行式）",
+   "",
+   "Stop talking, please.",
+   "請別說話了。"
+  ],
+  "tare": [
+   "名詞",
+   "（拉麵的）醬汁、醬底",
+   "",
+   "The tare makes the soup salty.",
+   "醬底讓湯有鹹味。"
+  ],
+  "taste": [
+   "名詞",
+   "味道",
+   "",
+   "I love the taste of mango.",
+   "我愛芒果的味道。"
+  ],
+  "tastes": [
+   "動詞",
+   "嚐起來（taste 的第三人稱）",
+   "",
+   "This tastes great.",
+   "這很好吃。"
+  ],
+  "technique": [
+   "名詞",
+   "技巧、技法",
+   "",
+   "He has a good technique.",
+   "他技巧很好。"
+  ],
+  "tell": [
+   "動詞",
+   "告訴",
+   "",
+   "Please tell me the truth.",
+   "請告訴我實話。"
+  ],
+  "temperature": [
+   "名詞",
+   "溫度",
+   "",
+   "Check the temperature every hour.",
+   "每小時檢查溫度。"
+  ],
+  "tender": [
+   "形容詞",
+   "（肉）嫩的",
+   "",
+   "The beef is very tender.",
+   "牛肉很嫩。"
+  ],
+  "test": [
+   "名詞",
+   "測試",
+   "",
+   "The test failed.",
+   "測試沒過。"
+  ],
+  "texture": [
+   "名詞",
+   "口感、質地",
+   "",
+   "I like the texture of this bread.",
+   "我喜歡這麵包的口感。"
+  ],
+  "thank": [
+   "動詞",
+   "謝謝",
+   "",
+   "Thank you for your help.",
+   "謝謝你的幫忙。"
+  ],
+  "that's": [
+   "縮寫",
+   "那是（that is）",
+   "",
+   "That's a good idea.",
+   "好主意。"
+  ],
+  "their": [
+   "代名詞",
+   "他們的",
+   "",
+   "This is their office.",
+   "這是他們的辦公室。"
+  ],
+  "these": [
+   "代名詞",
+   "這些",
+   "",
+   "These are my files.",
+   "這些是我的檔案。"
+  ],
+  "they're": [
+   "縮寫",
+   "他們是（they are）",
+   "",
+   "They're on the way.",
+   "他們在路上了。"
+  ],
+  "thick": [
+   "形容詞",
+   "濃的、厚的",
+   "",
+   "The soup is thick.",
+   "湯很濃。"
+  ],
+  "thicker": [
+   "形容詞",
+   "更濃的（thick 的比較級）",
+   "",
+   "Use thicker paper.",
+   "用厚一點的紙。"
+  ],
+  "thickest": [
+   "形容詞",
+   "最濃的（thick 的最高級）",
+   "",
+   "This is the thickest book.",
+   "這是最厚的書。"
+  ],
+  "thickness": [
+   "名詞",
+   "粗細、厚度",
+   "",
+   "Check the thickness of the board.",
+   "檢查電路板的厚度。"
+  ],
+  "thing": [
+   "名詞",
+   "事情、東西",
+   "",
+   "One more thing.",
+   "還有一件事。"
+  ],
+  "things": [
+   "名詞",
+   "事情（複數）",
+   "",
+   "First things first.",
+   "先做最重要的事。"
+  ],
+  "thinly": [
+   "副詞",
+   "薄薄地、細細地",
+   "",
+   "Slice the meat thinly.",
+   "肉切薄片。"
+  ],
+  "thinnest": [
+   "形容詞",
+   "最稀的、最薄的（thin 的最高級）",
+   "",
+   "This is the thinnest phone.",
+   "這是最薄的手機。"
+  ],
+  "those": [
+   "代名詞",
+   "那些",
+   "",
+   "Those boxes are empty.",
+   "那些箱子是空的。"
+  ],
+  "thought": [
+   "動詞",
+   "想（think 的過去式；這句為字幕聽不清）",
+   "想法",
+   "I thought you were busy.",
+   "我以為你在忙。"
+  ],
+  "through": [
+   "介系詞",
+   "（punch through）穿過、衝出",
+   "",
+   "Walk through the door.",
+   "穿過那扇門。"
+  ],
+  "throw": [
+   "動詞",
+   "（throw out）丟掉",
+   "",
+   "Don't throw it away.",
+   "別把它丟掉。"
+  ],
+  "tilting": [
+   "動詞",
+   "傾斜（tilt 的進行式）",
+   "",
+   "The picture is tilting.",
+   "那幅畫歪了。"
+  ],
+  "tin": [
+   "名詞",
+   "（烘焙用的）模、罐",
+   "錫",
+   "Put the cake mix in a tin.",
+   "把蛋糕糊倒進模子。"
+  ],
+  "tokyo": [
+   "地名",
+   "東京",
+   "",
+   "Tokyo is a big city.",
+   "東京是大城市。"
+  ],
+  "tokyo's": [
+   "地名",
+   "東京的",
+   "",
+   "Tokyo's trains are crowded.",
+   "東京的電車很擠。"
+  ],
+  "tomatoes": [
+   "名詞",
+   "番茄（複數）",
+   "",
+   "Buy some tomatoes.",
+   "買些番茄。"
+  ],
+  "tonkotsu": [
+   "名詞",
+   "豚骨（日文，豬骨湯頭）",
+   "",
+   "Tonkotsu soup is rich.",
+   "豚骨湯很濃。"
+  ],
+  "top": [
+   "動詞",
+   "（top off）加滿；放在上面",
+   "頂端",
+   "Top the cake with fruit.",
+   "蛋糕上放水果。"
+  ],
+  "toppings": [
+   "名詞",
+   "配料（複數）",
+   "",
+   "What toppings do you want?",
+   "你要什麼配料？"
+  ],
+  "tops": [
+   "名詞",
+   "（蔥的）上段、頂部",
+   "上衣",
+   "Cut off the carrot tops.",
+   "把紅蘿蔔頂端切掉。"
+  ],
+  "touch": [
+   "動詞",
+   "摸",
+   "",
+   "Don't touch the screen.",
+   "不要摸螢幕。"
+  ],
+  "towns": [
+   "名詞",
+   "城鎮（複數）",
+   "",
+   "Small towns are quiet.",
+   "小鎮很安靜。"
+  ],
+  "trade": [
+   "動詞",
+   "貿易、做買賣",
+   "",
+   "Taiwan trades with many countries.",
+   "台灣跟很多國家做貿易。"
+  ],
+  "train": [
+   "名詞",
+   "火車",
+   "",
+   "I take the train to work.",
+   "我搭火車上班。"
+  ],
+  "transfer": [
+   "動詞",
+   "移到、轉移",
+   "",
+   "Transfer the file to my computer.",
+   "把檔案傳到我電腦。"
+  ],
+  "trapping": [
+   "動詞",
+   "鎖住、困住（trap 的進行式）",
+   "",
+   "The lid is trapping the steam.",
+   "蓋子把蒸氣鎖住。"
+  ],
+  "traps": [
+   "動詞",
+   "鎖住（trap 的第三人稱）",
+   "",
+   "This jacket traps heat.",
+   "這件外套很保暖。"
+  ],
+  "treat": [
+   "動詞",
+   "對待",
+   "請客",
+   "Treat others with respect.",
+   "尊重地對待別人。"
+  ],
+  "trust": [
+   "動詞",
+   "相信",
+   "",
+   "Trust me.",
+   "相信我。"
+  ],
+  "truth": [
+   "名詞",
+   "真相",
+   "",
+   "Tell me the truth.",
+   "告訴我真相。"
+  ],
+  "twists": [
+   "名詞",
+   "變化、新花樣（複數）",
+   "扭轉",
+   "The story has many twists.",
+   "這故事有很多轉折。"
+  ],
+  "type": [
+   "名詞",
+   "種類",
+   "",
+   "What type of music do you like?",
+   "你喜歡哪種音樂？"
+  ],
+  "types": [
+   "名詞",
+   "種類（複數）",
+   "",
+   "We sell three types of cables.",
+   "我們賣三種線材。"
+  ],
+  "ugly": [
+   "形容詞",
+   "醜的",
+   "",
+   "That sweater is ugly.",
+   "那件毛衣好醜。"
+  ],
+  "uh": [
+   "感嘆詞",
+   "呃",
+   "",
+   "Uh, I forgot.",
+   "呃，我忘了。"
+  ],
+  "umami": [
+   "名詞",
+   "鮮味",
+   "",
+   "Mushrooms add umami.",
+   "香菇能增加鮮味。"
+  ],
+  "undergoing": [
+   "動詞",
+   "經歷（undergo 的進行式）",
+   "",
+   "The factory is undergoing changes.",
+   "工廠正在經歷改變。"
+  ],
+  "understanding": [
+   "動詞",
+   "了解（understand 的進行式）",
+   "理解",
+   "Thanks for understanding.",
+   "謝謝你的體諒。"
+  ],
+  "use": [
+   "動詞",
+   "用",
+   "",
+   "Can I use your pen?",
+   "可以借你的筆嗎？"
+  ],
+  "uses": [
+   "動詞",
+   "用（use 的第三人稱）",
+   "",
+   "He uses a laptop.",
+   "他用筆電。"
+  ],
+  "using": [
+   "動詞",
+   "用（use 的進行式）",
+   "",
+   "I'm using the printer.",
+   "我正在用印表機。"
+  ],
+  "vegetables": [
+   "名詞",
+   "蔬菜（複數）",
+   "",
+   "Eat more vegetables.",
+   "多吃蔬菜。"
+  ],
+  "version": [
+   "名詞",
+   "版本",
+   "",
+   "This is the new version.",
+   "這是新版。"
+  ],
+  "versus": [
+   "介系詞",
+   "相對於、和……比",
+   "",
+   "Quality versus price.",
+   "品質和價格的比較。"
+  ],
+  "vide": [
+   "形容詞",
+   "（sous vide）舒肥",
+   "",
+   "I bought a sous vide machine.",
+   "我買了舒肥機。"
+  ],
+  "video": [
+   "名詞",
+   "影片",
+   "",
+   "Watch this video.",
+   "看這部影片。"
+  ],
+  "viscosity": [
+   "名詞",
+   "黏稠度",
+   "",
+   "Check the viscosity of the glue.",
+   "檢查膠的黏度。"
+  ],
+  "visiting": [
+   "動詞",
+   "參觀、拜訪（visit 的進行式）",
+   "",
+   "I'm visiting my parents.",
+   "我去看我爸媽。"
+  ],
+  "watching": [
+   "動詞",
+   "觀看（watch 的進行式）",
+   "",
+   "Thanks for watching.",
+   "謝謝收看。"
+  ],
+  "water": [
+   "名詞",
+   "水",
+   "",
+   "Can I have some water?",
+   "可以給我一點水嗎？"
+  ],
+  "way": [
+   "名詞",
+   "樣子、方式",
+   "",
+   "Do it this way.",
+   "這樣做。"
+  ],
+  "we're": [
+   "縮寫",
+   "我們是／我們要（we are）",
+   "",
+   "We're almost done.",
+   "我們快好了。"
+  ],
+  "well": [
+   "副詞",
+   "很好地",
+   "",
+   "You did well.",
+   "你做得很好。"
+  ],
+  "wet": [
+   "形容詞",
+   "濕的",
+   "",
+   "The floor is wet.",
+   "地板是濕的。"
+  ],
+  "what's": [
+   "縮寫",
+   "什麼是（what is）",
+   "",
+   "What's the problem?",
+   "怎麼了？"
+  ],
+  "whatever": [
+   "代名詞",
+   "任何……的東西",
+   "",
+   "Eat whatever you like.",
+   "你愛吃什麼就吃什麼。"
+  ],
+  "wheat": [
+   "名詞",
+   "小麥",
+   "",
+   "Bread is made from wheat.",
+   "麵包是小麥做的。"
+  ],
+  "whether": [
+   "連接詞",
+   "不管是……還是",
+   "",
+   "Whether you like it or not, we must go.",
+   "不管你喜不喜歡，我們都得去。"
+  ],
+  "which": [
+   "代名詞",
+   "那個（關係代名詞）、哪一個",
+   "",
+   "Which one do you want?",
+   "你要哪一個？"
+  ],
+  "while": [
+   "連接詞",
+   "當……的時候",
+   "",
+   "I read while I wait.",
+   "我邊等邊看書。"
+  ],
+  "white": [
+   "形容詞",
+   "白色的",
+   "",
+   "I want a white shirt.",
+   "我要白襯衫。"
+  ],
+  "whoo": [
+   "感嘆詞",
+   "哇、嗚呼（興奮）",
+   "",
+   "Whoo, we won!",
+   "嗚呼，我們贏了！"
+  ],
+  "without": [
+   "介系詞",
+   "沒有、不……",
+   "",
+   "I can't work without coffee.",
+   "沒咖啡我沒辦法工作。"
+  ],
+  "worked": [
+   "動詞",
+   "（worked with）處理過、用過（work 的過去分詞）",
+   "工作",
+   "I've worked here for three years.",
+   "我在這裡工作三年了。"
+  ],
+  "wow": [
+   "感嘆詞",
+   "哇",
+   "",
+   "Wow, that's amazing!",
+   "哇，太厲害了！"
+  ],
+  "yatai": [
+   "名詞",
+   "屋台（日本路邊攤）",
+   "",
+   "We ate ramen at a yatai.",
+   "我們在屋台吃拉麵。"
+  ],
+  "yeah": [
+   "感嘆詞",
+   "對、是啊",
+   "",
+   "Yeah, I know.",
+   "對，我知道。"
+  ],
+  "yellow": [
+   "形容詞",
+   "黃色的",
+   "",
+   "The banana is yellow.",
+   "香蕉是黃色的。"
+  ],
+  "yield": [
+   "動詞",
+   "帶來、產生",
+   "產量",
+   "This process yields better results.",
+   "這個流程帶來更好的結果。"
+  ],
+  "yokohama": [
+   "地名",
+   "橫濱（日本港口城市）",
+   "",
+   "Yokohama has a big Chinatown.",
+   "橫濱有很大的中華街。"
+  ],
+  "yokohama's": [
+   "地名",
+   "橫濱的",
+   "",
+   "Yokohama's harbor is beautiful.",
+   "橫濱的港口很漂亮。"
+  ],
+  "yolk": [
+   "名詞",
+   "蛋黃",
+   "",
+   "I don't eat egg yolk.",
+   "我不吃蛋黃。"
+  ],
+  "you'd": [
+   "縮寫",
+   "你會（you would）",
+   "",
+   "More than you'd think.",
+   "比你想的還多。"
+  ],
+  "you'll": [
+   "縮寫",
+   "你將（you will）",
+   "",
+   "You'll like it.",
+   "你會喜歡的。"
+  ],
+  "you've": [
+   "縮寫",
+   "你已經（you have）",
+   "",
+   "You've done a great job.",
+   "你做得很好。"
+  ],
+  "ziploc": [
+   "名詞",
+   "夾鏈袋（品牌名）",
+   "",
+   "Put the cookies in a Ziploc bag.",
+   "把餅乾放進夾鏈袋。"
+  ]
+ },
+ "phrases": []
+}
